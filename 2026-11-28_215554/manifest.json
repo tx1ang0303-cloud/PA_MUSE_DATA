@@ -1,0 +1,14 @@
+{
+ "exported_at": "2026-11-28T21:55:54",
+ "window_hours": 24.0,
+ "config_version": "2026-11-29-r2.2",
+ "code_commit": "27a2f3e",
+ "counts": {
+  "decisions": 419,
+  "trade_journal.jsonl": 0,
+  "tier2b_shadow.jsonl": 1,
+  "log_lines": 3432,
+  "positions_history": 19,
+  "candle_files": 7
+ }
+}
