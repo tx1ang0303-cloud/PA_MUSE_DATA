@@ -1,0 +1,1 @@
+{"ts": "2026-11-28 21:45:56", "config_version": "2026-11-29-r2.2", "inst": "SOL-USDT-SWAP", "live_px": 70.15, "trend_ok": true, "trend_reason": "1H 趋势 down，与方向一致", "plan": {"order_direction": "做空", "order_type": "限价单", "entry_price": 70.35, "stop_loss_price": 70.7, "take_profit_price": 69.65, "take_profit_price_2": 69.3, "trade_confidence": 50}}
