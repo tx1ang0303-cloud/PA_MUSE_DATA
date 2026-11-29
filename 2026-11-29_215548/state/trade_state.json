@@ -1,0 +1,45 @@
+{
+ "plans": {
+  "DOGE-USDT-SWAP|long|0.0574": {
+   "instId": "DOGE-USDT-SWAP",
+   "posSide": "long",
+   "entry": 0.0574,
+   "sl": 0.05708,
+   "tp1": 0.05793,
+   "tp2": 0.05858,
+   "placed_at": "2026-11-29 15:01:43"
+  },
+  "LINK-USDT-SWAP|long|9.258": {
+   "instId": "LINK-USDT-SWAP",
+   "posSide": "long",
+   "entry": 9.258,
+   "sl": 9.229,
+   "tp1": 9.302,
+   "tp2": 9.337,
+   "placed_at": "2026-11-29 15:03:04"
+  }
+ },
+ "positions": {
+  "XRP-USDT-SWAP|short": {
+   "instId": "XRP-USDT-SWAP",
+   "posSide": "short",
+   "sz": 0.39,
+   "entry": 0.9461,
+   "sl": 0.946,
+   "tp1": 0.9401,
+   "tp2": 0.9371,
+   "updated_at": "2026-11-28 05:59:12",
+   "breakeven": true
+  },
+  "LINK-USDT-SWAP|long": {
+   "instId": "LINK-USDT-SWAP",
+   "posSide": "long",
+   "sz": 43.2,
+   "entry": 9.258,
+   "sl": 9.229,
+   "tp1": 9.302,
+   "tp2": 9.337,
+   "updated_at": "2026-11-29 15:03:11"
+  }
+ }
+}
