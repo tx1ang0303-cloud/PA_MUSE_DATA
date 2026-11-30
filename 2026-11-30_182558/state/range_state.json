@@ -1,0 +1,95 @@
+{
+ "LINK-USDT-SWAP": {
+  "symbol": "LINK",
+  "inst": "LINK-USDT-SWAP",
+  "orders": {
+   "long": {
+    "ord_id": "<id>",
+    "px": 8.99,
+    "sl": 8.921,
+    "tp1": 9.06,
+    "tp2": 9.095,
+    "margin": 83.285073,
+    "risk": 9.991,
+    "placed": 1796059778.2
+   }
+  },
+  "filled": {
+   "short": {
+    "at": 1796059308.3,
+    "entry": 9.11,
+    "sl": 9.162,
+    "ord_id": "<id>",
+    "placed": 1796050595.5,
+    "cTime": 1796058872085.0
+   }
+  },
+  "range": {
+   "high": 9.159,
+   "low": 8.961,
+   "height": 0.198,
+   "height_pct": 0.02185,
+   "atr": 0.02924469,
+   "height_atr": 6.77,
+   "bars": 100,
+   "touches_high": 6,
+   "touches_low": 4,
+   "spread": {
+    "high_new": true,
+    "high_old": true,
+    "low_new": true,
+    "low_old": true
+   },
+   "side_pick": {
+    "score": 1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 2.03",
+    "vol_ratio": 2.029,
+    "pick": "both"
+   }
+  },
+  "refreshed": 1796062930.6
+ },
+ "BNB-USDT-SWAP": {
+  "symbol": "BNB",
+  "inst": "BNB-USDT-SWAP",
+  "orders": {
+   "short": {
+    "ord_id": "<id>",
+    "px": 554.66,
+    "sl": 557.55,
+    "tp1": 551.76,
+    "tp2": 550.31,
+    "margin": 169.0197,
+    "risk": 9.2864,
+    "placed": 1796060868.3
+   }
+  },
+  "filled": {},
+  "range": {
+   "high": 555.89,
+   "low": 547.63,
+   "height": 8.26,
+   "height_pct": 0.01497,
+   "atr": 1.21802161,
+   "height_atr": 6.78,
+   "bars": 100,
+   "touches_high": 6,
+   "touches_low": 7,
+   "spread": {
+    "high_new": true,
+    "high_old": true,
+    "low_new": true,
+    "low_old": true
+   },
+   "side_pick": {
+    "score": 0,
+    "direction": "bearish",
+    "bias": "近端方向 bearish、阳线量 / 阴线量 1.23",
+    "vol_ratio": 1.23,
+    "pick": "short"
+   }
+  },
+  "refreshed": 1796062930.6
+ }
+}
