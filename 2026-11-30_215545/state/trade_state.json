@@ -1,0 +1,795 @@
+{
+ "owned": {
+  "MSTR-USDT-SWAP|long": {
+   "cTime": 1796005910743.0,
+   "source": "market",
+   "at": "2026-11-30 02:31:57",
+   "sz": 3.19
+  },
+  "TQQQ-USDT-SWAP|long": {
+   "cTime": 1796007744167.0,
+   "source": "market",
+   "at": "2026-11-30 03:02:31",
+   "sz": 2.9
+  },
+  "SOL-USDT-SWAP|long": {
+   "cTime": 1796008305363.0,
+   "source": "trigger",
+   "at": "2026-11-30 03:16:01",
+   "sz": 7.28
+  },
+  "TRUMP-USDT-SWAP|short": {
+   "cTime": 1796046599521.0,
+   "source": "trigger",
+   "at": "2026-11-30 13:51:43",
+   "sz": 4829.0
+  },
+  "UNI-USDT-SWAP|long": {
+   "cTime": 1796022715369.0,
+   "source": "trigger",
+   "at": "2026-11-30 07:13:57",
+   "sz": 176.0
+  },
+  "NEAR-USDT-SWAP|long": {
+   "cTime": 1796031954225.0,
+   "source": "trigger",
+   "at": "2026-11-30 09:47:06",
+   "sz": 29.7
+  },
+  "ZEC-USDT-SWAP|long": {
+   "cTime": 1796064501164.0,
+   "source": "trigger",
+   "at": "2026-11-30 18:52:35",
+   "sz": 114.0
+  },
+  "LTC-USDT-SWAP|long": {
+   "cTime": 1796038742630.0,
+   "source": "range",
+   "at": "2026-11-30 11:40:07"
+  },
+  "WLD-USDT-SWAP|long": {
+   "cTime": 1796040037255.0,
+   "source": "range",
+   "at": "2026-11-30 12:01:03"
+  },
+  "HYPE-USDT-SWAP|long": {
+   "cTime": 1796041965138.0,
+   "source": "trigger",
+   "at": "2026-11-30 12:36:37",
+   "sz": 48.0
+  },
+  "BCH-USDT-SWAP|long": {
+   "cTime": 1796065385654.0,
+   "source": "range",
+   "at": "2026-11-30 19:04:44"
+  },
+  "LINK-USDT-SWAP|long": {
+   "cTime": 1796067682748.0,
+   "source": "range",
+   "at": "2026-11-30 19:43:23"
+  },
+  "TRUMP-USDT-SWAP|long": {
+   "cTime": 1796053959819.0,
+   "source": "range",
+   "at": "2026-11-30 15:55:06"
+  },
+  "ENA-USDT-SWAP|short": {
+   "cTime": 1796056434662.0,
+   "source": "trigger",
+   "at": "2026-11-30 16:39:15",
+   "sz": 400.0
+  },
+  "LINK-USDT-SWAP|short": {
+   "cTime": 1796058872085.0,
+   "source": "range",
+   "at": "2026-11-30 17:21:50"
+  },
+  "MSTR-USDT-SWAP|short": {
+   "cTime": 1796068501147.0,
+   "source": "trigger",
+   "at": "2026-11-30 19:59:12",
+   "sz": 7.92
+  }
+ },
+ "plans": {
+  "TQQQ-USDT-SWAP|long|50.05": {
+   "instId": "TQQQ-USDT-SWAP",
+   "posSide": "long",
+   "entry": 50.05,
+   "sl": 49.53,
+   "tp1": 50.56,
+   "tp2": 51.17,
+   "tp3": 51.78,
+   "stages": [],
+   "placed_at": "2026-11-30 03:02:23"
+  },
+  "UNI-USDT-SWAP|long|4.689": {
+   "instId": "UNI-USDT-SWAP",
+   "posSide": "long",
+   "entry": 4.689,
+   "sl": 4.638,
+   "tp1": 4.788,
+   "tp2": 4.887,
+   "tp3": 4.986,
+   "stages": [],
+   "placed_at": "2026-11-30 07:01:57"
+  },
+  "XRP-USDT-SWAP|short|0.9468": {
+   "instId": "XRP-USDT-SWAP",
+   "posSide": "short",
+   "entry": 0.9468,
+   "sl": 0.9539,
+   "tp1": 0.9397,
+   "tp2": 0.9362,
+   "tp3": 0.9326,
+   "stages": [
+    0.9519,
+    0.9529
+   ],
+   "placed_at": "2026-11-30 09:36:34"
+  },
+  "SUI-USDT-SWAP|short|0.6601": {
+   "instId": "SUI-USDT-SWAP",
+   "posSide": "short",
+   "entry": 0.6601,
+   "sl": 0.6643,
+   "tp1": 0.6559,
+   "tp2": 0.6538,
+   "tp3": 0.6517,
+   "stages": [
+    0.6631,
+    0.6637
+   ],
+   "placed_at": "2026-11-30 09:52:55"
+  },
+  "XRP-USDT-SWAP|long|0.935": {
+   "instId": "XRP-USDT-SWAP",
+   "posSide": "long",
+   "entry": 0.935,
+   "sl": 0.9289,
+   "tp1": 0.9411,
+   "tp2": 0.9441,
+   "tp3": 0.9472,
+   "stages": [
+    0.9306,
+    0.9297
+   ],
+   "placed_at": "2026-11-30 10:22:09"
+  },
+  "SUI-USDT-SWAP|long|0.6525": {
+   "instId": "SUI-USDT-SWAP",
+   "posSide": "long",
+   "entry": 0.6525,
+   "sl": 0.6487,
+   "tp1": 0.6564,
+   "tp2": 0.6583,
+   "tp3": 0.6603,
+   "stages": [
+    0.6498,
+    0.6492
+   ],
+   "placed_at": "2026-11-30 10:22:23"
+  },
+  "TRUMP-USDT-SWAP|long|0.6927": {
+   "instId": "TRUMP-USDT-SWAP",
+   "posSide": "long",
+   "entry": 0.6927,
+   "sl": 0.6836,
+   "tp1": 0.7018,
+   "tp2": 0.7063,
+   "tp3": 0.7109,
+   "stages": [
+    0.6862,
+    0.6849
+   ],
+   "placed_at": "2026-11-30 10:51:35"
+  },
+  "LTC-USDT-SWAP|long|43.28": {
+   "instId": "LTC-USDT-SWAP",
+   "posSide": "long",
+   "entry": 43.28,
+   "sl": 43.06,
+   "tp1": 43.5,
+   "tp2": 43.6,
+   "tp3": 43.71,
+   "stages": [
+    43.12,
+    43.09
+   ],
+   "placed_at": "2026-11-30 11:11:40"
+  },
+  "AVAX-USDT-SWAP|short|6.462": {
+   "instId": "AVAX-USDT-SWAP",
+   "posSide": "short",
+   "entry": 6.462,
+   "sl": 6.503,
+   "tp1": 6.421,
+   "tp2": 6.4,
+   "tp3": 6.379,
+   "stages": [
+    6.491,
+    6.497
+   ],
+   "placed_at": "2026-11-30 12:03:22"
+  },
+  "HYPE-USDT-SWAP|long|65.493": {
+   "instId": "HYPE-USDT-SWAP",
+   "posSide": "long",
+   "entry": 65.493,
+   "sl": 65.073,
+   "tp1": 66.333,
+   "tp2": 67.487,
+   "tp3": 68.327,
+   "stages": [],
+   "placed_at": "2026-11-30 12:32:08"
+  },
+  "FIL-USDT-SWAP|short|0.5226": {
+   "instId": "FIL-USDT-SWAP",
+   "posSide": "short",
+   "entry": 0.5226,
+   "sl": 0.5262,
+   "tp1": 0.519,
+   "tp2": 0.5173,
+   "tp3": 0.5155,
+   "stages": [
+    0.5252,
+    0.5257
+   ],
+   "placed_at": "2026-11-30 12:42:05"
+  },
+  "AVAX-USDT-SWAP|short|6.454": {
+   "instId": "AVAX-USDT-SWAP",
+   "posSide": "short",
+   "entry": 6.454,
+   "sl": 6.493,
+   "tp1": 6.415,
+   "tp2": 6.395,
+   "tp3": 6.375,
+   "stages": [
+    6.482,
+    6.488
+   ],
+   "placed_at": "2026-11-30 13:17:15"
+  },
+  "AVAX-USDT-SWAP|long|6.375": {
+   "instId": "AVAX-USDT-SWAP",
+   "posSide": "long",
+   "entry": 6.375,
+   "sl": 6.336,
+   "tp1": 6.414,
+   "tp2": 6.434,
+   "tp3": 6.454,
+   "stages": [
+    6.347,
+    6.341
+   ],
+   "placed_at": "2026-11-30 13:27:12"
+  },
+  "TRUMP-USDT-SWAP|short|0.7021": {
+   "instId": "TRUMP-USDT-SWAP",
+   "posSide": "short",
+   "entry": 0.7021,
+   "sl": 0.7114,
+   "tp1": 0.687,
+   "tp2": 0.6719,
+   "tp3": 0.6568,
+   "stages": [],
+   "placed_at": "2026-11-30 13:46:58"
+  },
+  "TRUMP-USDT-SWAP|short|0.7087": {
+   "instId": "TRUMP-USDT-SWAP",
+   "posSide": "short",
+   "entry": 0.7087,
+   "sl": 0.7169,
+   "tp1": 0.7005,
+   "tp2": 0.6964,
+   "tp3": 0.6923,
+   "stages": [
+    0.7146
+   ],
+   "placed_at": "2026-11-30 15:06:54"
+  },
+  "TRUMP-USDT-SWAP|long|0.687": {
+   "instId": "TRUMP-USDT-SWAP",
+   "posSide": "long",
+   "entry": 0.687,
+   "sl": 0.6766,
+   "tp1": 0.6974,
+   "tp2": 0.7026,
+   "tp3": 0.7078,
+   "stages": [
+    0.6796,
+    0.6781
+   ],
+   "placed_at": "2026-11-30 15:47:47"
+  },
+  "DOGE-USDT-SWAP|short|0.05833": {
+   "instId": "DOGE-USDT-SWAP",
+   "posSide": "short",
+   "entry": 0.05833,
+   "sl": 0.05883,
+   "tp1": 0.05782,
+   "tp2": 0.05757,
+   "tp3": 0.05731,
+   "stages": [
+    0.05869,
+    0.05876
+   ],
+   "placed_at": "2026-11-30 15:57:17"
+  },
+  "DOGE-USDT-SWAP|long|0.05731": {
+   "instId": "DOGE-USDT-SWAP",
+   "posSide": "long",
+   "entry": 0.05731,
+   "sl": 0.05681,
+   "tp1": 0.05782,
+   "tp2": 0.05807,
+   "tp3": 0.05833,
+   "stages": [
+    0.05695,
+    0.05688
+   ],
+   "placed_at": "2026-11-30 16:58:24"
+  },
+  "LINK-USDT-SWAP|long|8.986": {
+   "instId": "LINK-USDT-SWAP",
+   "posSide": "long",
+   "entry": 8.986,
+   "sl": 8.926,
+   "tp1": 9.046,
+   "tp2": 9.076,
+   "tp3": 9.107,
+   "stages": [
+    8.943,
+    8.934
+   ],
+   "placed_at": "2026-11-30 16:22:31"
+  },
+  "ENA-USDT-SWAP|short|0.09857": {
+   "instId": "ENA-USDT-SWAP",
+   "posSide": "short",
+   "entry": 0.09857,
+   "sl": 0.10097,
+   "tp1": 0.0961,
+   "tp2": 0.09333,
+   "tp3": 0.09086,
+   "stages": [
+    0.10034
+   ],
+   "placed_at": "2026-11-30 16:32:35"
+  },
+  "TRUMP-USDT-SWAP|long|0.6871": {
+   "instId": "TRUMP-USDT-SWAP",
+   "posSide": "long",
+   "entry": 0.6871,
+   "sl": 0.6765,
+   "tp1": 0.6978,
+   "tp2": 0.7031,
+   "tp3": 0.7085,
+   "stages": [
+    0.6795,
+    0.678
+   ],
+   "placed_at": "2026-11-30 16:33:03"
+  },
+  "LINK-USDT-SWAP|long|8.99": {
+   "instId": "LINK-USDT-SWAP",
+   "posSide": "long",
+   "entry": 8.99,
+   "sl": 8.921,
+   "tp1": 9.06,
+   "tp2": 9.095,
+   "tp3": 9.13,
+   "stages": [
+    8.941,
+    8.931
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-11-30 19:39:40"
+  },
+  "DOGE-USDT-SWAP|long|0.05735": {
+   "instId": "DOGE-USDT-SWAP",
+   "posSide": "long",
+   "entry": 0.05735,
+   "sl": 0.05676,
+   "tp1": 0.05794,
+   "tp2": 0.05822,
+   "tp3": 0.05852,
+   "stages": [
+    0.05693,
+    0.05684
+   ],
+   "placed_at": "2026-11-30 17:29:54"
+  },
+  "DOGE-USDT-SWAP|short|0.05852": {
+   "instId": "DOGE-USDT-SWAP",
+   "posSide": "short",
+   "entry": 0.05852,
+   "sl": 0.05911,
+   "tp1": 0.05793,
+   "tp2": 0.05765,
+   "tp3": 0.05735,
+   "stages": [
+    0.05894,
+    0.05903
+   ],
+   "placed_at": "2026-11-30 17:43:27"
+  },
+  "BNB-USDT-SWAP|long|548.86": {
+   "instId": "BNB-USDT-SWAP",
+   "posSide": "long",
+   "entry": 548.86,
+   "sl": 545.97,
+   "tp1": 551.76,
+   "tp2": 553.21,
+   "tp3": 554.66,
+   "stages": [
+    546.8,
+    546.38
+   ],
+   "placed_at": "2026-11-30 17:48:01"
+  },
+  "BNB-USDT-SWAP|short|554.66": {
+   "instId": "BNB-USDT-SWAP",
+   "posSide": "short",
+   "entry": 554.66,
+   "sl": 557.55,
+   "tp1": 551.76,
+   "tp2": 550.31,
+   "tp3": 548.86,
+   "stages": [
+    556.72,
+    557.14
+   ],
+   "placed_at": "2026-11-30 17:48:07"
+  },
+  "ZEC-USDT-SWAP|long|776.94": {
+   "instId": "ZEC-USDT-SWAP",
+   "posSide": "long",
+   "entry": 776.94,
+   "sl": 769.09,
+   "tp1": 791.71,
+   "tp2": 806.48,
+   "tp3": 821.25,
+   "stages": [],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-11-30 18:46:48"
+  },
+  "BCH-USDT-SWAP|long|207.86": {
+   "instId": "BCH-USDT-SWAP",
+   "posSide": "long",
+   "entry": 207.86,
+   "sl": 206.25,
+   "tp1": 209.47,
+   "tp2": 210.27,
+   "tp3": 211.08,
+   "stages": [
+    206.71,
+    206.48
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-11-30 18:47:18"
+  },
+  "BCH-USDT-SWAP|short|211.08": {
+   "instId": "BCH-USDT-SWAP",
+   "posSide": "short",
+   "entry": 211.08,
+   "sl": 212.69,
+   "tp1": 209.47,
+   "tp2": 208.67,
+   "tp3": 207.86,
+   "stages": [
+    212.23,
+    212.46
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-11-30 19:04:50"
+  },
+  "BNB-USDT-SWAP|short|554.5": {
+   "instId": "BNB-USDT-SWAP",
+   "posSide": "short",
+   "entry": 554.5,
+   "sl": 557.76,
+   "tp1": 551.23,
+   "tp2": 549.6,
+   "tp3": 547.96,
+   "stages": [
+    556.83,
+    557.3
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-11-30 19:16:22"
+  },
+  "LINK-USDT-SWAP|short|9.13": {
+   "instId": "LINK-USDT-SWAP",
+   "posSide": "short",
+   "entry": 9.13,
+   "sl": 9.199,
+   "tp1": 9.06,
+   "tp2": 9.025,
+   "tp3": 8.99,
+   "stages": [
+    9.179,
+    9.189
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-11-30 19:28:48"
+  },
+  "SOL-USDT-SWAP|short|71.5": {
+   "instId": "SOL-USDT-SWAP",
+   "posSide": "short",
+   "entry": 71.5,
+   "sl": 72.09,
+   "tp1": 70.91,
+   "tp2": 70.63,
+   "tp3": 70.33,
+   "stages": [
+    71.92,
+    72.01
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-11-30 19:39:50"
+  },
+  "MSTR-USDT-SWAP|short|79.15": {
+   "instId": "MSTR-USDT-SWAP",
+   "posSide": "short",
+   "entry": 79.15,
+   "sl": 80.32,
+   "tp1": 77.38,
+   "tp2": 75.61,
+   "tp3": 73.84,
+   "stages": [
+    79.97
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-11-30 19:50:31"
+  },
+  "SOL-USDT-SWAP|long|70.33": {
+   "instId": "SOL-USDT-SWAP",
+   "posSide": "long",
+   "entry": 70.33,
+   "sl": 69.74,
+   "tp1": 70.92,
+   "tp2": 71.2,
+   "tp3": 71.5,
+   "stages": [
+    69.91,
+    69.82
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-11-30 19:59:36"
+  },
+  "WLD-USDT-SWAP|long|0.2384": {
+   "instId": "WLD-USDT-SWAP",
+   "posSide": "long",
+   "entry": 0.2384,
+   "sl": 0.2359,
+   "tp1": 0.241,
+   "tp2": 0.2423,
+   "tp3": 0.2436,
+   "stages": [
+    0.2366,
+    0.2362
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-11-30 20:22:30"
+  },
+  "WLD-USDT-SWAP|short|0.2436": {
+   "instId": "WLD-USDT-SWAP",
+   "posSide": "short",
+   "entry": 0.2436,
+   "sl": 0.2461,
+   "tp1": 0.241,
+   "tp2": 0.2397,
+   "tp3": 0.2384,
+   "stages": [
+    0.2454,
+    0.2458
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-11-30 20:09:31"
+  },
+  "NEAR-USDT-SWAP|long|2.904": {
+   "instId": "NEAR-USDT-SWAP",
+   "posSide": "long",
+   "entry": 2.904,
+   "sl": 2.872,
+   "tp1": 2.952,
+   "tp2": 2.976,
+   "tp3": 3.001,
+   "stages": [
+    2.883,
+    2.877
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-11-30 21:04:04"
+  },
+  "NEAR-USDT-SWAP|short|3.001": {
+   "instId": "NEAR-USDT-SWAP",
+   "posSide": "short",
+   "entry": 3.001,
+   "sl": 3.033,
+   "tp1": 2.953,
+   "tp2": 2.929,
+   "tp3": 2.904,
+   "stages": [
+    3.022,
+    3.028
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-11-30 21:18:28"
+  },
+  "LINK-USDT-SWAP|long|8.976": {
+   "instId": "LINK-USDT-SWAP",
+   "posSide": "long",
+   "entry": 8.976,
+   "sl": 8.921,
+   "tp1": 9.06,
+   "tp2": 9.102,
+   "tp3": 9.144,
+   "stages": [
+    8.941,
+    8.931
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-11-30 21:18:36"
+  },
+  "LINK-USDT-SWAP|short|9.144": {
+   "instId": "LINK-USDT-SWAP",
+   "posSide": "short",
+   "entry": 9.144,
+   "sl": 9.199,
+   "tp1": 9.06,
+   "tp2": 9.018,
+   "tp3": 8.976,
+   "stages": [
+    9.179,
+    9.189
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-11-30 21:21:50"
+  }
+ },
+ "positions": {
+  "TQQQ-USDT-SWAP|long": {
+   "instId": "TQQQ-USDT-SWAP",
+   "posSide": "long",
+   "sz": 2.9,
+   "entry": 50.05,
+   "sl": 50.48,
+   "tp1": 50.56,
+   "tp2": 51.17,
+   "tp3": 51.78,
+   "stages": [],
+   "stages_placed": true,
+   "ctime": 1796007744167.0,
+   "tp_done": 1,
+   "breakeven": true,
+   "locked": false,
+   "updated_at": "2026-11-30 03:02:30",
+   "risk0": 0.52,
+   "peak": 50.91,
+   "peak_ts": 1796024136972
+  },
+  "LTC-USDT-SWAP|long": {
+   "instId": "LTC-USDT-SWAP",
+   "posSide": "long",
+   "sz": 37.7,
+   "entry": 43.28,
+   "ctime": 1796038742630.0,
+   "sl": 43.06,
+   "tp1": 43.5,
+   "tp2": 43.6,
+   "tp3": 43.71,
+   "stages": [
+    43.12,
+    43.09
+   ],
+   "stages_placed": true,
+   "tp_done": 0,
+   "breakeven": false,
+   "locked": false,
+   "updated_at": "2026-11-30 11:40:50",
+   "risk0": 0.22,
+   "peak": 43.32,
+   "peak_ts": 1796039147176
+  },
+  "HYPE-USDT-SWAP|long": {
+   "instId": "HYPE-USDT-SWAP",
+   "posSide": "long",
+   "sz": 48.0,
+   "entry": 65.497,
+   "ctime": 1796041965138.0,
+   "sl": 65.563,
+   "tp1": 66.333,
+   "tp2": 67.487,
+   "tp3": 68.327,
+   "stages": [],
+   "stages_placed": true,
+   "tp_done": 0,
+   "breakeven": true,
+   "locked": false,
+   "updated_at": "2026-11-30 12:35:52",
+   "risk0": 0.424,
+   "peak": 65.993,
+   "peak_ts": 1796043349958
+  },
+  "ENA-USDT-SWAP|short": {
+   "instId": "ENA-USDT-SWAP",
+   "posSide": "short",
+   "sz": 400.0,
+   "entry": 0.09856,
+   "ctime": 1796056434662.0,
+   "sl": 0.10097,
+   "tp1": 0.0961,
+   "tp2": 0.09333,
+   "tp3": 0.09086,
+   "stages": [
+    0.10034
+   ],
+   "stages_placed": true,
+   "tp_done": 0,
+   "breakeven": false,
+   "locked": false,
+   "updated_at": "2026-11-30 16:38:59",
+   "risk0": 0.00241,
+   "peak": 0.0982,
+   "peak_ts": 1796069547963
+  },
+  "ZEC-USDT-SWAP|long": {
+   "instId": "ZEC-USDT-SWAP",
+   "posSide": "long",
+   "sz": 114.0,
+   "entry": 777.21,
+   "ctime": 1796064501164.0,
+   "sl": 769.09,
+   "tp1": 791.71,
+   "tp2": 806.48,
+   "tp3": 821.25,
+   "stages": [],
+   "stages_placed": true,
+   "tp_done": 0,
+   "breakeven": false,
+   "locked": false,
+   "updated_at": "2026-11-30 18:52:28",
+   "risk0": 8.12,
+   "peak": 780.8,
+   "peak_ts": 1796065029764
+  },
+  "BCH-USDT-SWAP|long": {
+   "instId": "BCH-USDT-SWAP",
+   "posSide": "long",
+   "sz": 55.9,
+   "entry": 207.86,
+   "ctime": 1796065385654.0,
+   "sl": 209.47,
+   "tp1": 209.47,
+   "tp2": 210.27,
+   "tp3": 211.08,
+   "stages": [],
+   "stages_placed": true,
+   "tp_done": 2,
+   "breakeven": true,
+   "locked": true,
+   "updated_at": "2026-11-30 19:09:34",
+   "risk0": 1.61,
+   "peak": 210.46,
+   "peak_ts": 1796073411187
+  }
+ }
+}
