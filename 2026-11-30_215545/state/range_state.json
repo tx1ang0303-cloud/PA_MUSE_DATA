@@ -1,0 +1,106 @@
+{
+ "NEAR-USDT-SWAP": {
+  "symbol": "NEAR",
+  "inst": "NEAR-USDT-SWAP",
+  "orders": {
+   "long": {
+    "ord_id": "<id>",
+    "px": 2.904,
+    "sl": 2.872,
+    "tp1": 2.952,
+    "tp2": 2.976,
+    "margin": 85.479969,
+    "risk": 10.1764,
+    "placed": 1796072635.8
+   },
+   "short": {
+    "ord_id": "<id>",
+    "px": 3.001,
+    "sl": 3.033,
+    "tp1": 2.953,
+    "tp2": 2.929,
+    "margin": 177.747993,
+    "risk": 10.2715,
+    "placed": 1796073501.3
+   }
+  },
+  "filled": {},
+  "range": {
+   "high": 3.01,
+   "low": 2.895,
+   "height": 0.115,
+   "height_pct": 0.03895,
+   "atr": 0.01292093,
+   "height_atr": 8.9,
+   "bars": 100,
+   "touches_high": 9,
+   "touches_low": 4,
+   "spread": {
+    "high_new": true,
+    "high_old": true,
+    "low_new": true,
+    "low_old": true
+   },
+   "side_pick": {
+    "score": 1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 2.08",
+    "vol_ratio": 2.082,
+    "pick": "both"
+   }
+  },
+  "refreshed": 1796075486.5
+ },
+ "LINK-USDT-SWAP": {
+  "symbol": "LINK",
+  "inst": "LINK-USDT-SWAP",
+  "orders": {
+   "long": {
+    "ord_id": "<id>",
+    "px": 8.976,
+    "sl": 8.921,
+    "tp1": 9.06,
+    "tp2": 9.102,
+    "margin": 104.453643,
+    "risk": 10.2755,
+    "placed": 1796073501.3
+   },
+   "short": {
+    "ord_id": "<id>",
+    "px": 9.144,
+    "sl": 9.199,
+    "tp1": 9.06,
+    "tp2": 9.018,
+    "margin": 121.5284,
+    "risk": 8.4032,
+    "placed": 1796073699.9
+   }
+  },
+  "filled": {},
+  "range": {
+   "high": 9.159,
+   "low": 8.961,
+   "height": 0.198,
+   "height_pct": 0.02185,
+   "atr": 0.02426182,
+   "height_atr": 8.16,
+   "bars": 100,
+   "touches_high": 5,
+   "touches_low": 6,
+   "spread": {
+    "high_new": true,
+    "high_old": true,
+    "low_new": true,
+    "low_old": true
+   },
+   "side_pick": {
+    "score": 1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 2.42",
+    "vol_ratio": 2.422,
+    "pick": "both"
+   }
+  },
+  "refreshed": 1796075486.5
+ }
+}
