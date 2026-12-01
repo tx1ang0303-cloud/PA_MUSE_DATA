@@ -1,0 +1,184 @@
+{
+ "ETH-USDT-SWAP": {
+  "symbol": "ETH",
+  "inst": "ETH-USDT-SWAP",
+  "orders": {
+   "short": [
+    {
+     "ord_id": "<id>",
+     "tier": "inner",
+     "px": 1720.0,
+     "sl": 1734.92,
+     "tp1": 1705.08,
+     "tp2": 1697.62,
+     "margin": 118.330945,
+     "risk": 9.0574,
+     "placed": 1796136957.7
+    },
+    {
+     "ord_id": "<id>",
+     "tier": "edge",
+     "px": 1722.98,
+     "sl": 1734.92,
+     "tp1": 1705.08,
+     "tp2": 1696.13,
+     "margin": 72.348091,
+     "risk": 4.5194,
+     "placed": 1796136957.7
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 1726.39,
+   "low": 1683.76,
+   "height": 42.63,
+   "height_pct": 0.025,
+   "atr": 8.03147661,
+   "height_atr": 5.31,
+   "bars": 100,
+   "touches_high": 5,
+   "touches_low": 4,
+   "spread": {
+    "high_new": true,
+    "high_old": true,
+    "low_new": true,
+    "low_old": true
+   },
+   "side_pick": {
+    "score": -1,
+    "direction": "bearish",
+    "bias": "近端方向 bearish、阳线量 / 阴线量 1.04",
+    "vol_ratio": 1.035,
+    "pick": "short"
+   }
+  },
+  "refreshed": 1796139412.4
+ },
+ "BTC-USDT-SWAP": {
+  "symbol": "BTC",
+  "inst": "BTC-USDT-SWAP",
+  "orders": {
+   "long": [
+    {
+     "ord_id": "<id>",
+     "tier": "inner",
+     "px": 60317.9,
+     "sl": 59837.4,
+     "tp1": 60798.5,
+     "tp2": 61038.8,
+     "margin": 48.881605,
+     "risk": 9.0914,
+     "placed": 1796137515.2
+    },
+    {
+     "ord_id": "<id>",
+     "tier": "edge",
+     "px": 60221.8,
+     "sl": 59837.4,
+     "tp1": 60798.5,
+     "tp2": 61086.8,
+     "margin": 29.75328,
+     "risk": 4.5176,
+     "placed": 1796137515.2
+    }
+   ],
+   "short": [
+    {
+     "ord_id": "<id>",
+     "tier": "inner",
+     "px": 61279.1,
+     "sl": 61759.6,
+     "tp1": 60798.5,
+     "tp2": 60558.2,
+     "margin": 131.006451,
+     "risk": 9.1596,
+     "placed": 1796137912.0
+    },
+    {
+     "ord_id": "<id>",
+     "tier": "edge",
+     "px": 61375.2,
+     "sl": 61759.6,
+     "tp1": 60798.5,
+     "tp2": 60510.2,
+     "margin": 32.8796,
+     "risk": 1.8465,
+     "placed": 1796137912.0
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 61485.0,
+   "low": 60112.0,
+   "height": 1373.0,
+   "height_pct": 0.02258,
+   "atr": 254.16911875,
+   "height_atr": 5.4,
+   "bars": 100,
+   "touches_high": 10,
+   "touches_low": 4,
+   "spread": {
+    "high_new": true,
+    "high_old": true,
+    "low_new": true,
+    "low_old": true
+   },
+   "side_pick": {
+    "score": 1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 1.21",
+    "vol_ratio": 1.209,
+    "pick": "both"
+   }
+  },
+  "refreshed": 1796139412.4
+ },
+ "ARB-USDT-SWAP": {
+  "symbol": "ARB",
+  "inst": "ARB-USDT-SWAP",
+  "orders": {
+   "short": [
+    {
+     "ord_id": "<id>",
+     "tier": "inner",
+     "px": 0.11774,
+     "sl": 0.11882,
+     "tp1": 0.11665,
+     "tp2": 0.11611,
+     "margin": 28.9,
+     "risk": 2.3281,
+     "exp": 0.13,
+     "placed": 1796138984.2
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 0.1182,
+   "low": 0.1151,
+   "height": 0.0031,
+   "height_pct": 0.02658,
+   "atr": 0.00057729,
+   "height_atr": 5.37,
+   "bars": 100,
+   "touches_high": 9,
+   "touches_low": 3,
+   "spread": {
+    "high_new": true,
+    "high_old": true,
+    "low_new": true,
+    "low_old": true
+   },
+   "side_pick": {
+    "score": -1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 0.72",
+    "vol_ratio": 0.718,
+    "pick": "both"
+   }
+  },
+  "refreshed": 1796139412.4
+ }
+}
