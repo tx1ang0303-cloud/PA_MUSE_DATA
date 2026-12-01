@@ -1,0 +1,40 @@
+{
+ "ZEC-USDT-SWAP": {
+  "symbol": "ZEC",
+  "inst": "ZEC-USDT-SWAP",
+  "market": "crypto",
+  "system": "crypto",
+  "tier": "试仓",
+  "setup": "H1",
+  "stance": "均衡",
+  "side": "long",
+  "entry": 832.42,
+  "stop": 821.81,
+  "tp1": 853.64,
+  "tp2": 891.14,
+  "tp3": 912.36,
+  "stages": [],
+  "runner": false,
+  "runner_atr": null,
+  "pullback": false,
+  "breakout_px": 832.42,
+  "win": 40,
+  "confidence": 60,
+  "cost_win_pct": 0.0008,
+  "cost_loss_pct": 0.0012,
+  "created": 1796166068.4,
+  "expires": 1796167868.4,
+  "mode": "trigger",
+  "htf": {
+   "factor": 1.0,
+   "why": "",
+   "pos52": 0.429,
+   "weekly": "above",
+   "src": "okx"
+  },
+  "sz": 39.0,
+  "risk": 4.5275,
+  "algo_id": "<id>",
+  "margin": 27.612518
+ }
+}
