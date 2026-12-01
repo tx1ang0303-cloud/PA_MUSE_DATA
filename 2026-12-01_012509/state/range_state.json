@@ -1,0 +1,54 @@
+{
+ "TQQQ-USDT-SWAP": {
+  "symbol": "TQQQ",
+  "inst": "TQQQ-USDT-SWAP",
+  "orders": {
+   "long": {
+    "ord_id": "<id>",
+    "px": 50.27,
+    "sl": 49.93,
+    "tp1": 50.78,
+    "tp2": 51.04,
+    "margin": 62.941402,
+    "risk": 9.6311,
+    "placed": 1796088071.5
+   },
+   "short": {
+    "ord_id": "<id>",
+    "px": 51.3,
+    "sl": 51.64,
+    "tp1": 50.79,
+    "tp2": 50.53,
+    "margin": 160.192111,
+    "risk": 9.6156,
+    "placed": 1796088071.5
+   }
+  },
+  "filled": {},
+  "range": {
+   "high": 51.39,
+   "low": 50.18,
+   "height": 1.21,
+   "height_pct": 0.02383,
+   "atr": 0.17615296,
+   "height_atr": 6.87,
+   "bars": 100,
+   "touches_high": 6,
+   "touches_low": 9,
+   "spread": {
+    "high_new": true,
+    "high_old": true,
+    "low_new": true,
+    "low_old": true
+   },
+   "side_pick": {
+    "score": -1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 0.48",
+    "vol_ratio": 0.483,
+    "pick": "both"
+   }
+  },
+  "refreshed": 1796088071.5
+ }
+}
