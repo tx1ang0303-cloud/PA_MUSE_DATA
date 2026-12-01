@@ -1,0 +1,62 @@
+{
+ "TSLA-USDT-SWAP": {
+  "symbol": "TSLA",
+  "inst": "TSLA-USDT-SWAP",
+  "market": "stocks",
+  "system": "stocks1h",
+  "tier": "确认",
+  "setup": "H2",
+  "stance": "均衡",
+  "side": "long",
+  "entry": 414.14,
+  "stop": 411.93,
+  "tp1": 418.56,
+  "tp2": 422.98,
+  "tp3": 427.4,
+  "stages": [],
+  "win": 40,
+  "confidence": 60,
+  "cost_win_pct": 0.0008,
+  "cost_loss_pct": 0.0012,
+  "created": 1796095960.0,
+  "expires": 1796103160.0,
+  "mode": "poll",
+  "htf": {
+   "factor": 1.0,
+   "why": "",
+   "pos52": 0.58,
+   "weekly": "above",
+   "src": "yahoo"
+  }
+ },
+ "IREN-USDT-SWAP": {
+  "symbol": "IREN",
+  "inst": "IREN-USDT-SWAP",
+  "market": "stocks",
+  "system": "stocks1h",
+  "tier": "确认",
+  "setup": "H2",
+  "stance": "均衡",
+  "side": "long",
+  "entry": 15.28,
+  "stop": 14.95,
+  "tp1": 15.67,
+  "tp2": 16.06,
+  "tp3": 16.45,
+  "stages": [],
+  "win": 56,
+  "confidence": 60,
+  "cost_win_pct": 0.0008,
+  "cost_loss_pct": 0.0012,
+  "created": 1796095960.0,
+  "expires": 1796103160.0,
+  "mode": "poll",
+  "htf": {
+   "factor": 0.5,
+   "why": "周线 520 偏空，和这单方向相反",
+   "pos52": 0.066,
+   "weekly": "below",
+   "src": "yahoo"
+  }
+ }
+}
