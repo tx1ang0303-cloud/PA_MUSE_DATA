@@ -1,0 +1,25 @@
+{
+ "exported_at": "2026-12-01T11:40:07",
+ "exported_at_epoch": 1796125207.1,
+ "utc_offset_hours": 0.0,
+ "window_hours": 24.0,
+ "config_version": "2026-12-01-r3.24",
+ "code_commit": "f960c28",
+ "deployed_tag": "v2026.12.01-r3.24",
+ "counts": {
+  "decisions": 0,
+  "trade_journal.jsonl": 152,
+  "tier2b_shadow.jsonl": 2,
+  "rules_shadow.jsonl": 6829,
+  "log_lines": 32001,
+  "state/range_state.json": 1,
+  "state/rules_pending.json": 0,
+  "state/manual_busy.json": 0,
+  "state/instruments_meta.json": 4,
+  "state/trade_state.json": 3,
+  "deploy_history.jsonl": 29,
+  "auto_deploy_log_lines": 300,
+  "positions_history": 96,
+  "candle_files": 46
+ }
+}
