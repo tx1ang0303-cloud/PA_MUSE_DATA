@@ -1,0 +1,36 @@
+{
+ "ENA-USDT-SWAP": {
+  "symbol": "ENA",
+  "inst": "ENA-USDT-SWAP",
+  "market": "crypto",
+  "system": "crypto15",
+  "tier": "15m",
+  "setup": "H2",
+  "stance": "均衡",
+  "side": "long",
+  "entry": 0.10389,
+  "stop": 0.10309,
+  "tp1": 0.10476,
+  "tp2": 0.10563,
+  "tp3": 0.1065,
+  "stages": [],
+  "win": 58,
+  "confidence": 60,
+  "cost_win_pct": 0.0008,
+  "cost_loss_pct": 0.0012,
+  "created": 1796089591.2,
+  "expires": 1796091391.2,
+  "mode": "trigger",
+  "htf": {
+   "factor": 0.5,
+   "why": "周线 520 偏空，和这单方向相反",
+   "pos52": 0.147,
+   "weekly": "below",
+   "src": "okx"
+  },
+  "sz": 521.0,
+  "risk": 4.8175,
+  "algo_id": "<id>",
+  "margin": 33.871172
+ }
+}
