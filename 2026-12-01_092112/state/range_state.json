@@ -1,0 +1,54 @@
+{
+ "INTC-USDT-SWAP": {
+  "symbol": "INTC",
+  "inst": "INTC-USDT-SWAP",
+  "orders": {
+   "long": {
+    "ord_id": "<id>",
+    "px": 58.84,
+    "sl": 58.58,
+    "tp1": 59.23,
+    "tp2": 59.42,
+    "margin": 113.36048,
+    "risk": 9.639,
+    "placed": 1796087464.2
+   },
+   "short": {
+    "ord_id": "<id>",
+    "px": 59.62,
+    "sl": 59.88,
+    "tp1": 59.23,
+    "tp2": 59.04,
+    "margin": 200.0,
+    "risk": 6.3045,
+    "placed": 1796087866.6
+   }
+  },
+  "filled": {},
+  "range": {
+   "high": 59.69,
+   "low": 58.77,
+   "height": 0.92,
+   "height_pct": 0.01553,
+   "atr": 0.16769027,
+   "height_atr": 5.49,
+   "bars": 100,
+   "touches_high": 6,
+   "touches_low": 9,
+   "spread": {
+    "high_new": true,
+    "high_old": true,
+    "low_new": true,
+    "low_old": true
+   },
+   "side_pick": {
+    "score": 1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 2.59",
+    "vol_ratio": 2.586,
+    "pick": "both"
+   }
+  },
+  "refreshed": 1796087866.6
+ }
+}
