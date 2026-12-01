@@ -1,0 +1,53 @@
+{
+ "LTC-USDT-SWAP": {
+  "symbol": "LTC",
+  "inst": "LTC-USDT-SWAP",
+  "orders": {
+   "short": {
+    "ord_id": "<id>",
+    "px": 44.26,
+    "sl": 44.52,
+    "tp1": 43.87,
+    "tp2": 43.68,
+    "margin": 156.576885,
+    "risk": 9.5347,
+    "placed": 1796107718.0
+   }
+  },
+  "filled": {
+   "long": {
+    "at": 1796108402.0,
+    "entry": 43.48,
+    "sl": 43.22,
+    "ord_id": "<id>",
+    "placed": 1796108237.5,
+    "cTime": 1796108402602.0
+   }
+  },
+  "range": {
+   "high": 44.33,
+   "low": 43.41,
+   "height": 0.92,
+   "height_pct": 0.02097,
+   "atr": 0.07906859,
+   "height_atr": 11.64,
+   "bars": 100,
+   "touches_high": 8,
+   "touches_low": 9,
+   "spread": {
+    "high_new": true,
+    "high_old": true,
+    "low_new": true,
+    "low_old": true
+   },
+   "side_pick": {
+    "score": -1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 0.50",
+    "vol_ratio": 0.504,
+    "pick": "both"
+   }
+  },
+  "refreshed": 1796108237.5
+ }
+}
