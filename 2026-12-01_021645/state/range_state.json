@@ -1,0 +1,105 @@
+{
+ "TQQQ-USDT-SWAP": {
+  "symbol": "TQQQ",
+  "inst": "TQQQ-USDT-SWAP",
+  "orders": {
+   "long": {
+    "ord_id": "<id>",
+    "px": 50.27,
+    "sl": 49.93,
+    "tp1": 50.78,
+    "tp2": 51.04,
+    "margin": 62.941402,
+    "risk": 9.6311,
+    "placed": 1796089933.4
+   },
+   "short": {
+    "ord_id": "<id>",
+    "px": 51.3,
+    "sl": 51.64,
+    "tp1": 50.79,
+    "tp2": 50.53,
+    "margin": 190.4203,
+    "risk": 8.573,
+    "placed": 1796091094.3
+   }
+  },
+  "filled": {},
+  "range": {
+   "high": 51.39,
+   "low": 50.18,
+   "height": 1.21,
+   "height_pct": 0.02383,
+   "atr": 0.1944327,
+   "height_atr": 6.22,
+   "bars": 100,
+   "touches_high": 6,
+   "touches_low": 10,
+   "spread": {
+    "high_new": true,
+    "high_old": true,
+    "low_new": true,
+    "low_old": true
+   },
+   "side_pick": {
+    "score": 0,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 0.94",
+    "vol_ratio": 0.938,
+    "pick": "both"
+   }
+  },
+  "refreshed": 1796091094.3
+ },
+ "TRUMP-USDT-SWAP": {
+  "symbol": "TRUMP",
+  "inst": "TRUMP-USDT-SWAP",
+  "orders": {
+   "long": {
+    "ord_id": "<id>",
+    "px": 0.7331,
+    "sl": 0.7224,
+    "tp1": 0.7492,
+    "tp2": 0.7572,
+    "margin": 51.880476,
+    "risk": 9.6467,
+    "placed": 1796088799.4
+   }
+  },
+  "filled": {
+   "short": {
+    "at": 1796091301.7,
+    "entry": 0.7618,
+    "sl": 0.7714,
+    "ord_id": "<id>",
+    "placed": 1796089958.3,
+    "cTime": 1796091238296.0
+   }
+  },
+  "range": {
+   "high": 0.7645,
+   "low": 0.7301,
+   "height": 0.0344,
+   "height_pct": 0.04603,
+   "atr": 0.00531936,
+   "height_atr": 6.47,
+   "bars": 100,
+   "touches_high": 4,
+   "touches_low": 11,
+   "spread": {
+    "high_new": true,
+    "high_old": true,
+    "low_new": true,
+    "low_old": true
+   },
+   "side_pick": {
+    "score": 2,
+    "direction": "bullish",
+    "bias": "近端方向 bullish、阳线量 / 阴线量 2.06",
+    "vol_ratio": 2.063,
+    "pick": "both"
+   }
+  },
+  "refreshed": 1796091117.9
+ }
+}
