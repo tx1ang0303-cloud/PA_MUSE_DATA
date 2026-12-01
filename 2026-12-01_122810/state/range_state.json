@@ -1,0 +1,98 @@
+{
+ "ZEC-USDT-SWAP": {
+  "symbol": "ZEC",
+  "inst": "ZEC-USDT-SWAP",
+  "orders": {},
+  "filled": {
+   "short": {
+    "at": 1796127298.6,
+    "entry": 850.68,
+    "sl": 857.05,
+    "ord_id": "<id>",
+    "placed": 1796125911.5,
+    "cTime": 1796127213350.0
+   }
+  },
+  "range": {
+   "high": 853.41,
+   "low": 835.21,
+   "height": 18.2,
+   "height_pct": 0.02156,
+   "atr": 3.79484242,
+   "height_atr": 4.8,
+   "bars": 100,
+   "touches_high": 8,
+   "touches_low": 9,
+   "spread": {
+    "high_new": true,
+    "high_old": true,
+    "low_new": true,
+    "low_old": true
+   },
+   "side_pick": {
+    "score": 1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 2.55",
+    "vol_ratio": 2.552,
+    "pick": "long"
+   }
+  },
+  "refreshed": 1796128000.4
+ },
+ "AVAX-USDT-SWAP": {
+  "symbol": "AVAX",
+  "inst": "AVAX-USDT-SWAP",
+  "orders": {
+   "short": [
+    {
+     "ord_id": "<id>",
+     "tier": "inner",
+     "px": 6.687,
+     "sl": 6.721,
+     "tp1": 6.653,
+     "tp2": 6.636,
+     "margin": 140.3308,
+     "risk": 6.7151,
+     "placed": 1796127099.8
+    },
+    {
+     "ord_id": "<id>",
+     "tier": "edge",
+     "px": 6.694,
+     "sl": 6.721,
+     "tp1": 6.653,
+     "tp2": 6.633,
+     "margin": 117.321245,
+     "risk": 4.63,
+     "placed": 1796127709.8
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 6.696,
+   "low": 6.605,
+   "height": 0.091,
+   "height_pct": 0.01368,
+   "atr": 0.01087776,
+   "height_atr": 8.37,
+   "bars": 100,
+   "touches_high": 3,
+   "touches_low": 9,
+   "spread": {
+    "high_new": true,
+    "high_old": true,
+    "low_new": true,
+    "low_old": true
+   },
+   "side_pick": {
+    "score": 0,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 1.09",
+    "vol_ratio": 1.094,
+    "pick": "short"
+   }
+  },
+  "refreshed": 1796128000.4
+ }
+}
