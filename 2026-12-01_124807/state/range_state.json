@@ -1,0 +1,98 @@
+{
+ "ZEC-USDT-SWAP": {
+  "symbol": "ZEC",
+  "inst": "ZEC-USDT-SWAP",
+  "orders": {},
+  "filled": {
+   "short": {
+    "at": 1796127298.6,
+    "entry": 850.68,
+    "sl": 857.05,
+    "ord_id": "<id>",
+    "placed": 1796125911.5,
+    "cTime": 1796127213350.0
+   }
+  },
+  "range": {
+   "high": 853.41,
+   "low": 835.21,
+   "height": 18.2,
+   "height_pct": 0.02156,
+   "atr": 3.79484242,
+   "height_atr": 4.8,
+   "bars": 100,
+   "touches_high": 8,
+   "touches_low": 9,
+   "spread": {
+    "high_new": true,
+    "high_old": true,
+    "low_new": true,
+    "low_old": true
+   },
+   "side_pick": {
+    "score": 1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 2.55",
+    "vol_ratio": 2.552,
+    "pick": "long"
+   }
+  },
+  "refreshed": 1796129229.1
+ },
+ "UNI-USDT-SWAP": {
+  "symbol": "UNI",
+  "inst": "UNI-USDT-SWAP",
+  "orders": {
+   "long": [
+    {
+     "ord_id": "<id>",
+     "tier": "inner",
+     "px": 4.908,
+     "sl": 4.865,
+     "tp1": 4.951,
+     "tp2": 4.971,
+     "margin": 38.079717,
+     "risk": 9.1515,
+     "placed": 1796128326.2
+    },
+    {
+     "ord_id": "<id>",
+     "tier": "edge",
+     "px": 4.899,
+     "sl": 4.865,
+     "tp1": 4.95,
+     "tp2": 4.976,
+     "margin": 27.931168,
+     "risk": 4.5707,
+     "placed": 1796128326.2
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 5.011,
+   "low": 4.89,
+   "height": 0.121,
+   "height_pct": 0.02444,
+   "atr": 0.01313432,
+   "height_atr": 9.21,
+   "bars": 100,
+   "touches_high": 3,
+   "touches_low": 6,
+   "spread": {
+    "high_new": true,
+    "high_old": true,
+    "low_new": true,
+    "low_old": true
+   },
+   "side_pick": {
+    "score": 0,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 1.15",
+    "vol_ratio": 1.15,
+    "pick": "long"
+   }
+  },
+  "refreshed": 1796129229.1
+ }
+}
