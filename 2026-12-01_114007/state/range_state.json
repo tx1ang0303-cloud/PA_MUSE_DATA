@@ -1,0 +1,58 @@
+{
+ "ZEC-USDT-SWAP": {
+  "symbol": "ZEC",
+  "inst": "ZEC-USDT-SWAP",
+  "orders": {
+   "long": [
+    {
+     "ord_id": "<id>",
+     "tier": "inner",
+     "px": 838.72,
+     "sl": 830.52,
+     "tp1": 846.93,
+     "tp2": 851.04,
+     "margin": 41.11361,
+     "risk": 9.1339,
+     "placed": 1796124923.2
+    },
+    {
+     "ord_id": "<id>",
+     "tier": "edge",
+     "px": 837.08,
+     "sl": 830.52,
+     "tp1": 846.93,
+     "tp2": 851.86,
+     "margin": 32.972012,
+     "risk": 4.6074,
+     "placed": 1796124923.2
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 858.66,
+   "low": 835.21,
+   "height": 23.45,
+   "height_pct": 0.02769,
+   "atr": 3.95886973,
+   "height_atr": 5.92,
+   "bars": 100,
+   "touches_high": 4,
+   "touches_low": 13,
+   "spread": {
+    "high_new": true,
+    "high_old": true,
+    "low_new": true,
+    "low_old": true
+   },
+   "side_pick": {
+    "score": 1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 1.70",
+    "vol_ratio": 1.698,
+    "pick": "long"
+   }
+  },
+  "refreshed": 1796125075.1
+ }
+}
