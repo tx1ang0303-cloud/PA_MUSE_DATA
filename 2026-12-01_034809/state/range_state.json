@@ -1,0 +1,44 @@
+{
+ "META-USDT-SWAP": {
+  "symbol": "META",
+  "inst": "META-USDT-SWAP",
+  "orders": {
+   "short": {
+    "ord_id": "<id>",
+    "px": 639.58,
+    "sl": 642.26,
+    "tp1": 635.55,
+    "tp2": 633.54,
+    "margin": 186.753112,
+    "risk": 9.4739,
+    "placed": 1796095586.0
+   }
+  },
+  "filled": {},
+  "range": {
+   "high": 640.34,
+   "low": 630.76,
+   "height": 9.58,
+   "height_pct": 0.01507,
+   "atr": 0.77405455,
+   "height_atr": 12.38,
+   "bars": 100,
+   "touches_high": 2,
+   "touches_low": 8,
+   "spread": {
+    "high_new": true,
+    "high_old": true,
+    "low_new": true,
+    "low_old": true
+   },
+   "side_pick": {
+    "score": 1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 1.58",
+    "vol_ratio": 1.58,
+    "pick": "short"
+   }
+  },
+  "refreshed": 1796096485.4
+ }
+}
