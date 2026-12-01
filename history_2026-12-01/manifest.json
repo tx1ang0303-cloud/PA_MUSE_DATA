@@ -1,0 +1,172 @@
+{
+ "exported_at": "2026-12-01T07:35:56+00:00",
+ "days": 90.0,
+ "bars": [
+  "1H",
+  "15m"
+ ],
+ "source": "https://www.okx.com/api/v5/market/history-candles",
+ "row_format": "[ts_ms, open, high, low, close, vol]",
+ "files": {
+  "SOXL-USDT-SWAP_1H": {
+   "n": 2159,
+   "first": 1788336000000,
+   "last": 1796104800000
+  },
+  "SOXL-USDT-SWAP_15m": {
+   "n": 8639,
+   "first": 1788335100000,
+   "last": 1796109300000
+  },
+  "TQQQ-USDT-SWAP_1H": {
+   "n": 2159,
+   "first": 1788336000000,
+   "last": 1796104800000
+  },
+  "TQQQ-USDT-SWAP_15m": {
+   "n": 8639,
+   "first": 1788335100000,
+   "last": 1796109300000
+  },
+  "NVDA-USDT-SWAP_1H": {
+   "n": 2159,
+   "first": 1788336000000,
+   "last": 1796104800000
+  },
+  "NVDA-USDT-SWAP_15m": {
+   "n": 8639,
+   "first": 1788335100000,
+   "last": 1796109300000
+  },
+  "TSLA-USDT-SWAP_1H": {
+   "n": 2159,
+   "first": 1788336000000,
+   "last": 1796104800000
+  },
+  "TSLA-USDT-SWAP_15m": {
+   "n": 8639,
+   "first": 1788335100000,
+   "last": 1796109300000
+  },
+  "PLTR-USDT-SWAP_1H": {
+   "n": 2159,
+   "first": 1788336000000,
+   "last": 1796104800000
+  },
+  "PLTR-USDT-SWAP_15m": {
+   "n": 8639,
+   "first": 1788335100000,
+   "last": 1796109300000
+  },
+  "MSTR-USDT-SWAP_1H": {
+   "n": 2159,
+   "first": 1788336000000,
+   "last": 1796104800000
+  },
+  "MSTR-USDT-SWAP_15m": {
+   "n": 8639,
+   "first": 1788335100000,
+   "last": 1796109300000
+  },
+  "COIN-USDT-SWAP_1H": {
+   "n": 2159,
+   "first": 1788336000000,
+   "last": 1796104800000
+  },
+  "COIN-USDT-SWAP_15m": {
+   "n": 8639,
+   "first": 1788335100000,
+   "last": 1796109300000
+  },
+  "QQQ-USDT-SWAP_1H": {
+   "n": 2159,
+   "first": 1788336000000,
+   "last": 1796104800000
+  },
+  "QQQ-USDT-SWAP_15m": {
+   "n": 8639,
+   "first": 1788335100000,
+   "last": 1796109300000
+  },
+  "ETH-USDT-SWAP_1H": {
+   "n": 2159,
+   "first": 1788336000000,
+   "last": 1796104800000
+  },
+  "ETH-USDT-SWAP_15m": {
+   "n": 8639,
+   "first": 1788335100000,
+   "last": 1796109300000
+  },
+  "LINK-USDT-SWAP_1H": {
+   "n": 2159,
+   "first": 1788336000000,
+   "last": 1796104800000
+  },
+  "LINK-USDT-SWAP_15m": {
+   "n": 8640,
+   "first": 1788335100000,
+   "last": 1796110200000
+  },
+  "BTC-USDT-SWAP_1H": {
+   "n": 2159,
+   "first": 1788336000000,
+   "last": 1796104800000
+  },
+  "BTC-USDT-SWAP_15m": {
+   "n": 8640,
+   "first": 1788335100000,
+   "last": 1796110200000
+  },
+  "SOL-USDT-SWAP_1H": {
+   "n": 2159,
+   "first": 1788336000000,
+   "last": 1796104800000
+  },
+  "SOL-USDT-SWAP_15m": {
+   "n": 8640,
+   "first": 1788335100000,
+   "last": 1796110200000
+  },
+  "XRP-USDT-SWAP_1H": {
+   "n": 2159,
+   "first": 1788336000000,
+   "last": 1796104800000
+  },
+  "XRP-USDT-SWAP_15m": {
+   "n": 8640,
+   "first": 1788335100000,
+   "last": 1796110200000
+  },
+  "AVAX-USDT-SWAP_1H": {
+   "n": 2159,
+   "first": 1788336000000,
+   "last": 1796104800000
+  },
+  "AVAX-USDT-SWAP_15m": {
+   "n": 8640,
+   "first": 1788335100000,
+   "last": 1796110200000
+  },
+  "DOGE-USDT-SWAP_1H": {
+   "n": 2159,
+   "first": 1788336000000,
+   "last": 1796104800000
+  },
+  "DOGE-USDT-SWAP_15m": {
+   "n": 8640,
+   "first": 1788335100000,
+   "last": 1796110200000
+  },
+  "BNB-USDT-SWAP_1H": {
+   "n": 2159,
+   "first": 1788336000000,
+   "last": 1796104800000
+  },
+  "BNB-USDT-SWAP_15m": {
+   "n": 8640,
+   "first": 1788335100000,
+   "last": 1796110200000
+  }
+ }
+}
