@@ -1,0 +1,29 @@
+{
+ "TQQQ-USDT-SWAP": {
+  "symbol": "TQQQ",
+  "inst": "TQQQ-USDT-SWAP",
+  "market": "stocks",
+  "system": "stocks15",
+  "tier": "15m",
+  "setup": "L2",
+  "stance": "均衡",
+  "side": "short",
+  "entry": 51.85,
+  "stop": 52.14,
+  "tp1": 51.53,
+  "tp2": 51.21,
+  "tp3": 50.89,
+  "stages": [],
+  "runner": false,
+  "runner_atr": null,
+  "pullback": true,
+  "breakout_px": 51.76,
+  "win": 58,
+  "confidence": 60,
+  "cost_win_pct": 0.0008,
+  "cost_loss_pct": 0.0012,
+  "created": 1796187760.4,
+  "expires": 1796189560.4,
+  "mode": "poll"
+ }
+}
