@@ -1,0 +1,29 @@
+{
+ "BNB-USDT-SWAP": {
+  "symbol": "BNB",
+  "inst": "BNB-USDT-SWAP",
+  "market": "crypto",
+  "system": "crypto",
+  "tier": "提前",
+  "setup": "H3",
+  "stance": "均衡",
+  "side": "long",
+  "entry": 568.01,
+  "stop": 563.83,
+  "tp1": 572.54,
+  "tp2": 577.07,
+  "tp3": 581.6,
+  "stages": [],
+  "runner": false,
+  "runner_atr": null,
+  "pullback": true,
+  "breakout_px": 569.21,
+  "win": 58,
+  "confidence": 60,
+  "cost_win_pct": 0.0008,
+  "cost_loss_pct": 0.0012,
+  "created": 1796186762.7,
+  "expires": 1796188562.7,
+  "mode": "poll"
+ }
+}
