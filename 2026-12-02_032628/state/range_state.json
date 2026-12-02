@@ -1,0 +1,48 @@
+{
+ "SOL-USDT-SWAP": {
+  "symbol": "SOL",
+  "inst": "SOL-USDT-SWAP",
+  "orders": {
+   "long": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 72.17,
+     "sl": 71.94,
+     "tp1": 72.41,
+     "tp2": 72.53,
+     "margin": 183.716191,
+     "risk": 9.0079,
+     "exp": 0.0,
+     "placed": 1796181065.4,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 72.74,
+   "low": 72.08,
+   "height": 0.66,
+   "height_pct": 0.00911,
+   "atr": 0.1655412,
+   "height_atr": 3.99,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 2,
+   "touches_low": 3,
+   "crossings": 6,
+   "last_ts": 1796181300000,
+   "side_pick": {
+    "score": 1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 2.41",
+    "vol_ratio": 2.413,
+    "pick": "long"
+   }
+  },
+  "refreshed": 1796181667.4
+ }
+}
