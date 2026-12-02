@@ -1,0 +1,48 @@
+{
+ "BTC-USDT-SWAP": {
+  "symbol": "BTC",
+  "inst": "BTC-USDT-SWAP",
+  "orders": {
+   "long": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 59294.7,
+     "sl": 59061.1,
+     "tp1": 59528.3,
+     "tp2": 59645.1,
+     "margin": 76.3196,
+     "risk": 4.0462,
+     "exp": 0.032,
+     "placed": 1796230592.8,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 59862.0,
+   "low": 59194.6,
+   "height": 667.4,
+   "height_pct": 0.01121,
+   "atr": 177.21560702,
+   "height_atr": 3.77,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 3,
+   "touches_low": 2,
+   "crossings": 6,
+   "last_ts": 1796230200000,
+   "side_pick": {
+    "score": 0,
+    "direction": "bullish",
+    "bias": "近端方向 bullish、阳线量 / 阴线量 0.82",
+    "vol_ratio": 0.822,
+    "pick": "long"
+   }
+  },
+  "refreshed": 1796230592.8
+ }
+}
