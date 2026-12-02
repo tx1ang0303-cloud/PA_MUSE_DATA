@@ -1,0 +1,108 @@
+{
+ "BTC-USDT-SWAP": {
+  "symbol": "BTC",
+  "inst": "BTC-USDT-SWAP",
+  "orders": {
+   "long": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 59294.7,
+     "sl": 59061.1,
+     "tp1": 59528.3,
+     "tp2": 59645.1,
+     "margin": 17.3615,
+     "risk": 0.9183,
+     "exp": 0.032,
+     "placed": 1796227594.3,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    },
+    {
+     "client_id": "<id>",
+     "tier": "edge",
+     "px": 59247.9,
+     "sl": 59061.1,
+     "tp1": 59528.3,
+     "tp2": 59668.5,
+     "margin": 97.13917,
+     "risk": 4.3222,
+     "exp": 0.028,
+     "placed": 1796228499.3,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 59862.0,
+   "low": 59194.6,
+   "height": 667.4,
+   "height_pct": 0.01121,
+   "atr": 165.61292604,
+   "height_atr": 4.03,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 3,
+   "touches_low": 2,
+   "crossings": 6,
+   "last_ts": 1796228100000,
+   "side_pick": {
+    "score": 1,
+    "direction": "bullish",
+    "bias": "近端方向 bullish、阳线量 / 阴线量 1.00",
+    "vol_ratio": 1.005,
+    "pick": "long"
+   }
+  },
+  "refreshed": 1796228499.3
+ },
+ "ETH-USDT-SWAP": {
+  "symbol": "ETH",
+  "inst": "ETH-USDT-SWAP",
+  "orders": {
+   "long": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 1659.16,
+     "sl": 1653.62,
+     "tp1": 1664.7,
+     "tp2": 1667.47,
+     "margin": 185.745357,
+     "risk": 8.6579,
+     "exp": 0.002,
+     "placed": 1796228499.3,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 1672.61,
+   "low": 1656.79,
+   "height": 15.82,
+   "height_pct": 0.0095,
+   "atr": 5.13130164,
+   "height_atr": 3.08,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 3,
+   "touches_low": 3,
+   "crossings": 7,
+   "last_ts": 1796228100000,
+   "side_pick": {
+    "score": 0,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 0.97",
+    "vol_ratio": 0.971,
+    "pick": "long"
+   }
+  },
+  "refreshed": 1796228499.3
+ }
+}
