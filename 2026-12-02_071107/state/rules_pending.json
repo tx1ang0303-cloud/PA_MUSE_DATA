@@ -1,0 +1,30 @@
+{
+ "COIN-USDT-SWAP": {
+  "symbol": "COIN",
+  "inst": "COIN-USDT-SWAP",
+  "market": "stocks",
+  "system": "stocks15",
+  "tier": "15m",
+  "setup": "L2",
+  "stance": "均衡",
+  "side": "short",
+  "entry": 108.08,
+  "stop": 108.6,
+  "tp1": 107.47,
+  "tp2": 106.86,
+  "tp3": 106.25,
+  "stages": [],
+  "runner": false,
+  "runner_atr": null,
+  "pullback": true,
+  "breakout_px": 107.98,
+  "win": 57,
+  "confidence": 60,
+  "cost_win_pct": 0.0008,
+  "cost_loss_pct": 0.0012,
+  "created": 1796194893.1,
+  "expires": 1796196693.1,
+  "mode": "poll",
+  "broke": true
+ }
+}
