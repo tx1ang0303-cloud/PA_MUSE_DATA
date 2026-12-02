@@ -1,0 +1,87 @@
+{
+ "XRP-USDT-SWAP": {
+  "symbol": "XRP",
+  "inst": "XRP-USDT-SWAP",
+  "orders": {},
+  "filled": {
+   "long": {
+    "at": 1796236012.9,
+    "entry": 0.9343,
+    "sl": 0.9305,
+    "ord_id": "<id>",
+    "placed": 1796235707.0,
+    "cTime": 1796235928710.0,
+    "structure_id": "<id>"
+   }
+  },
+  "range": {
+   "high": 0.9435,
+   "low": 0.9327,
+   "height": 0.0108,
+   "height_pct": 0.01151,
+   "atr": 0.00167905,
+   "height_atr": 6.43,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 3,
+   "touches_low": 2,
+   "crossings": 6,
+   "last_ts": 1796241300000,
+   "side_pick": {
+    "score": 1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 1.62",
+    "vol_ratio": 1.624,
+    "pick": "long"
+   }
+  },
+  "refreshed": 1796241760.0
+ },
+ "BTC-USDT-SWAP": {
+  "symbol": "BTC",
+  "inst": "BTC-USDT-SWAP",
+  "orders": {
+   "long": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 59294.7,
+     "sl": 59061.1,
+     "tp1": 59528.3,
+     "tp2": 59645.1,
+     "margin": 33.5954,
+     "risk": 2.267,
+     "exp": 0.032,
+     "placed": 1796241760.0,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 59862.0,
+   "low": 59194.6,
+   "height": 667.4,
+   "height_pct": 0.01121,
+   "atr": 97.30314843,
+   "height_atr": 6.86,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 4,
+   "touches_low": 3,
+   "crossings": 14,
+   "last_ts": 1796241300000,
+   "side_pick": {
+    "score": 1,
+    "direction": "bullish",
+    "bias": "近端方向 bullish、阳线量 / 阴线量 0.89",
+    "vol_ratio": 0.888,
+    "pick": "long"
+   }
+  },
+  "refreshed": 1796241760.0
+ }
+}
