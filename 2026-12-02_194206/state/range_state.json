@@ -1,0 +1,101 @@
+{
+ "XRP-USDT-SWAP": {
+  "symbol": "XRP",
+  "inst": "XRP-USDT-SWAP",
+  "orders": {},
+  "filled": {
+   "long": {
+    "at": 1796236012.9,
+    "entry": 0.9343,
+    "sl": 0.9305,
+    "ord_id": "<id>",
+    "placed": 1796235707.0,
+    "cTime": 1796235928710.0,
+    "structure_id": "<id>"
+   }
+  },
+  "range": {
+   "high": 0.9435,
+   "low": 0.9327,
+   "height": 0.0108,
+   "height_pct": 0.01151,
+   "atr": 0.00186404,
+   "height_atr": 5.79,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 3,
+   "touches_low": 2,
+   "crossings": 6,
+   "last_ts": 1796240100000,
+   "side_pick": {
+    "score": 2,
+    "direction": "bullish",
+    "bias": "近端方向 bullish、阳线量 / 阴线量 1.86",
+    "vol_ratio": 1.859,
+    "pick": "long"
+   }
+  },
+  "refreshed": 1796240514.8
+ },
+ "BTC-USDT-SWAP": {
+  "symbol": "BTC",
+  "inst": "BTC-USDT-SWAP",
+  "orders": {
+   "long": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 59294.7,
+     "sl": 59061.1,
+     "tp1": 59528.3,
+     "tp2": 59645.1,
+     "margin": 62.1451,
+     "risk": 4.1897,
+     "exp": 0.032,
+     "placed": 1796239407.1,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    },
+    {
+     "client_id": "<id>",
+     "tier": "edge",
+     "px": 59247.9,
+     "sl": 59061.1,
+     "tp1": 59528.3,
+     "tp2": 59668.5,
+     "margin": 17.2309,
+     "risk": 0.7444,
+     "exp": 0.028,
+     "placed": 1796240023.9,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 59862.0,
+   "low": 59194.6,
+   "height": 667.4,
+   "height_pct": 0.01121,
+   "atr": 110.61957929,
+   "height_atr": 6.03,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 4,
+   "touches_low": 3,
+   "crossings": 14,
+   "last_ts": 1796240100000,
+   "side_pick": {
+    "score": 1,
+    "direction": "bullish",
+    "bias": "近端方向 bullish、阳线量 / 阴线量 0.90",
+    "vol_ratio": 0.897,
+    "pick": "long"
+   }
+  },
+  "refreshed": 1796240514.8
+ }
+}
