@@ -1,0 +1,33 @@
+{
+ "QQQ-USDT-SWAP": {
+  "symbol": "QQQ",
+  "inst": "QQQ-USDT-SWAP",
+  "market": "stocks",
+  "system": "stocks1h",
+  "tier": "提前",
+  "setup": "H2",
+  "stance": "均衡",
+  "side": "long",
+  "entry": 664.97,
+  "stop": 660.36,
+  "tp1": 671.65,
+  "tp2": 678.33,
+  "tp3": 685.01,
+  "stages": [
+   662.25,
+   661.3
+  ],
+  "runner": false,
+  "runner_atr": null,
+  "pullback": true,
+  "breakout_px": 665.44,
+  "win": 51,
+  "confidence": 60,
+  "cost_win_pct": 0.0008,
+  "cost_loss_pct": 0.0012,
+  "created": 1796184100.1,
+  "expires": 1796185900.1,
+  "mode": "poll",
+  "broke": true
+ }
+}
