@@ -1,0 +1,74 @@
+{
+ "DOGE-USDT-SWAP": {
+  "symbol": "DOGE",
+  "inst": "DOGE-USDT-SWAP",
+  "orders": {
+   "long": [
+    {
+     "client_id": "<id>",
+     "tier": "edge",
+     "px": 0.05886,
+     "sl": 0.05868,
+     "tp1": 0.05913,
+     "tp2": 0.05927,
+     "margin": 92.923279,
+     "risk": 4.4125,
+     "exp": 0.021,
+     "placed": 1796223762.6,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ],
+   "short": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 0.05937,
+     "sl": 0.05959,
+     "tp1": 0.05914,
+     "tp2": 0.05902,
+     "margin": 31.3101,
+     "risk": 1.009,
+     "exp": 0.03,
+     "placed": 1796224040.2,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {
+   "long": {
+    "at": 1796224040.2,
+    "entry": 0.0589,
+    "sl": 0.05868,
+    "ord_id": "<id>",
+    "placed": 1796223422.7,
+    "cTime": 1796223952989.0,
+    "structure_id": "<id>"
+   }
+  },
+  "range": {
+   "high": 0.05946,
+   "low": 0.05881,
+   "height": 0.00065,
+   "height_pct": 0.01099,
+   "atr": 0.00019436,
+   "height_atr": 3.34,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 3,
+   "touches_low": 2,
+   "crossings": 3,
+   "last_ts": 1796223600000,
+   "side_pick": {
+    "score": 0,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 0.90",
+    "vol_ratio": 0.898,
+    "pick": "both"
+   }
+  },
+  "refreshed": 1796224040.2
+ }
+}
