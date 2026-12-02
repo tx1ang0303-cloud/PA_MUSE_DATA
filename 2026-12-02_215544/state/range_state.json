@@ -1,0 +1,48 @@
+{
+ "XRP-USDT-SWAP": {
+  "symbol": "XRP",
+  "inst": "XRP-USDT-SWAP",
+  "orders": {
+   "short": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 0.9419,
+     "sl": 0.9457,
+     "tp1": 0.9381,
+     "tp2": 0.9362,
+     "margin": 18.4467,
+     "risk": 0.9063,
+     "exp": 0.036,
+     "placed": 1796246484.6,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 0.9435,
+   "low": 0.9327,
+   "height": 0.0108,
+   "height_pct": 0.01151,
+   "atr": 0.00219107,
+   "height_atr": 4.93,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 3,
+   "touches_low": 3,
+   "crossings": 7,
+   "last_ts": 1796247900000,
+   "side_pick": {
+    "score": -1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 0.21",
+    "vol_ratio": 0.214,
+    "pick": "short"
+   }
+  },
+  "refreshed": 1796248263.7
+ }
+}
