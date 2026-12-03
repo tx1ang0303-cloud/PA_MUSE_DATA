@@ -1,0 +1,62 @@
+{
+ "XRP-USDT-SWAP": {
+  "symbol": "XRP",
+  "inst": "XRP-USDT-SWAP",
+  "orders": {
+   "short": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 0.8682,
+     "sl": 0.8754,
+     "tp1": 0.8609,
+     "tp2": 0.8573,
+     "margin": 95.833578,
+     "risk": 8.8035,
+     "exp": 0.123,
+     "placed": 1796304084.2,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    },
+    {
+     "client_id": "<id>",
+     "tier": "edge",
+     "px": 0.8696,
+     "sl": 0.8754,
+     "tp1": 0.8609,
+     "tp2": 0.8566,
+     "margin": 58.192275,
+     "risk": 4.4038,
+     "exp": 0.145,
+     "placed": 1796304084.2,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 0.8712,
+   "low": 0.8506,
+   "height": 0.0206,
+   "height_pct": 0.02393,
+   "atr": 0.00607915,
+   "height_atr": 3.39,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 2,
+   "touches_low": 2,
+   "crossings": 7,
+   "last_ts": 1796305200000,
+   "side_pick": {
+    "score": -1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 0.58",
+    "vol_ratio": 0.578,
+    "pick": "short"
+   }
+  },
+  "refreshed": 1796305680.0
+ }
+}
