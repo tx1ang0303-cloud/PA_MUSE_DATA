@@ -1,0 +1,62 @@
+{
+ "ETH-USDT-SWAP": {
+  "symbol": "ETH",
+  "inst": "ETH-USDT-SWAP",
+  "orders": {
+   "short": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 1582.47,
+     "sl": 1589.36,
+     "tp1": 1575.57,
+     "tp2": 1572.12,
+     "margin": 162.095093,
+     "risk": 8.5138,
+     "exp": 0.049,
+     "placed": 1796328124.7,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    },
+    {
+     "client_id": "<id>",
+     "tier": "edge",
+     "px": 1583.85,
+     "sl": 1589.36,
+     "tp1": 1575.57,
+     "tp2": 1571.43,
+     "margin": 81.6586,
+     "risk": 3.5718,
+     "exp": 0.049,
+     "placed": 1796328124.7,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 1585.42,
+   "low": 1565.72,
+   "height": 19.7,
+   "height_pct": 0.0125,
+   "atr": 8.16514155,
+   "height_atr": 2.41,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 2,
+   "touches_low": 3,
+   "crossings": 3,
+   "last_ts": 1796328000000,
+   "side_pick": {
+    "score": 0,
+    "direction": "bearish",
+    "bias": "近端方向 bearish、阳线量 / 阴线量 1.41",
+    "vol_ratio": 1.409,
+    "pick": "short"
+   }
+  },
+  "refreshed": 1796328413.2
+ }
+}
