@@ -1,0 +1,78 @@
+{
+ "MSTR-USDT-SWAP": {
+  "symbol": "MSTR",
+  "inst": "MSTR-USDT-SWAP",
+  "orders": {
+   "long": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 71.9,
+     "sl": 71.4,
+     "tp1": 72.41,
+     "tp2": 72.66,
+     "margin": 95.493806,
+     "risk": 8.2448,
+     "exp": 0.109,
+     "placed": 1796346344.4,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    },
+    {
+     "client_id": "<id>",
+     "tier": "edge",
+     "px": 71.8,
+     "sl": 71.4,
+     "tp1": 72.41,
+     "tp2": 72.71,
+     "margin": 57.951988,
+     "risk": 4.1212,
+     "exp": 0.124,
+     "placed": 1796346344.4,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ],
+   "short": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 72.92,
+     "sl": 73.42,
+     "tp1": 72.41,
+     "tp2": 72.16,
+     "margin": 77.2616,
+     "risk": 5.99,
+     "exp": 0.107,
+     "placed": 1796346344.4,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 73.13,
+   "low": 71.69,
+   "height": 1.44,
+   "height_pct": 0.01989,
+   "atr": 0.41900096,
+   "height_atr": 3.44,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 2,
+   "touches_low": 2,
+   "crossings": 8,
+   "last_ts": 1796346000000,
+   "side_pick": {
+    "score": 0,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 1.06",
+    "vol_ratio": 1.055,
+    "pick": "both"
+   }
+  },
+  "refreshed": 1796346344.4
+ }
+}
