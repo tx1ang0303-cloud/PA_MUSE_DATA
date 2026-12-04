@@ -1,0 +1,87 @@
+{
+ "SOL-USDT-SWAP": {
+  "symbol": "SOL",
+  "inst": "SOL-USDT-SWAP",
+  "orders": {},
+  "filled": {
+   "short": {
+    "at": 1796404527.6,
+    "entry": 64.67,
+    "sl": 64.93,
+    "ord_id": "<id>",
+    "placed": 1796404302.2,
+    "cTime": 1796404438158.0,
+    "structure_id": "<id>"
+   }
+  },
+  "range": {
+   "high": 64.78,
+   "low": 64.03,
+   "height": 0.75,
+   "height_pct": 0.01165,
+   "atr": 0.35453457,
+   "height_atr": 2.12,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 4,
+   "touches_low": 4,
+   "crossings": 8,
+   "last_ts": 1796404200000,
+   "side_pick": {
+    "score": -1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 0.81",
+    "vol_ratio": 0.813,
+    "pick": "short"
+   }
+  },
+  "refreshed": 1796404656.5
+ },
+ "DOGE-USDT-SWAP": {
+  "symbol": "DOGE",
+  "inst": "DOGE-USDT-SWAP",
+  "orders": {
+   "short": [
+    {
+     "client_id": "<id>",
+     "tier": "edge",
+     "px": 0.05536,
+     "sl": 0.05559,
+     "tp1": 0.05501,
+     "tp2": 0.05483,
+     "margin": 74.4504,
+     "risk": 3.7608,
+     "exp": 0.081,
+     "placed": 1796404656.5,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 0.05542,
+   "low": 0.05459,
+   "height": 0.00083,
+   "height_pct": 0.01509,
+   "atr": 0.00028101,
+   "height_atr": 2.95,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 2,
+   "touches_low": 2,
+   "crossings": 4,
+   "last_ts": 1796404200000,
+   "side_pick": {
+    "score": 0,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 1.11",
+    "vol_ratio": 1.106,
+    "pick": "short"
+   }
+  },
+  "refreshed": 1796404656.5
+ }
+}
