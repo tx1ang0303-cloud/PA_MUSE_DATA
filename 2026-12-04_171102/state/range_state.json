@@ -1,0 +1,62 @@
+{
+ "SOL-USDT-SWAP": {
+  "symbol": "SOL",
+  "inst": "SOL-USDT-SWAP",
+  "orders": {
+   "short": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 64.67,
+     "sl": 64.93,
+     "tp1": 64.41,
+     "tp2": 64.28,
+     "margin": 117.8228,
+     "risk": 5.7945,
+     "exp": 0.036,
+     "placed": 1796404009.6,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    },
+    {
+     "client_id": "<id>",
+     "tier": "edge",
+     "px": 64.72,
+     "sl": 64.93,
+     "tp1": 64.41,
+     "tp2": 64.25,
+     "margin": 5.6737,
+     "risk": 0.2334,
+     "exp": 0.035,
+     "placed": 1796404009.6,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 64.78,
+   "low": 64.03,
+   "height": 0.75,
+   "height_pct": 0.01165,
+   "atr": 0.35153122,
+   "height_atr": 2.13,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 4,
+   "touches_low": 4,
+   "crossings": 7,
+   "last_ts": 1796403600000,
+   "side_pick": {
+    "score": -1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 0.46",
+    "vol_ratio": 0.457,
+    "pick": "short"
+   }
+  },
+  "refreshed": 1796404009.6
+ }
+}
