@@ -1,0 +1,41 @@
+{
+ "DOGE-USDT-SWAP": {
+  "symbol": "DOGE",
+  "inst": "DOGE-USDT-SWAP",
+  "orders": {},
+  "filled": {
+   "long": {
+    "at": 1796406002.1,
+    "entry": 0.05471,
+    "sl": 0.05442,
+    "ord_id": "<id>",
+    "placed": 1796405206.0,
+    "cTime": 1796405842280.0,
+    "structure_id": "<id>"
+   }
+  },
+  "range": {
+   "high": 0.05542,
+   "low": 0.05459,
+   "height": 0.00083,
+   "height_pct": 0.01509,
+   "atr": 0.00025605,
+   "height_atr": 3.24,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 2,
+   "touches_low": 2,
+   "crossings": 5,
+   "last_ts": 1796405400000,
+   "side_pick": {
+    "score": -1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 0.83",
+    "vol_ratio": 0.833,
+    "pick": "both"
+   }
+  },
+  "refreshed": 1796406717.2
+ }
+}
