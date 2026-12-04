@@ -1,0 +1,122 @@
+{
+ "LINK-USDT-SWAP": {
+  "symbol": "LINK",
+  "inst": "LINK-USDT-SWAP",
+  "orders": {
+   "short": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 8.167,
+     "sl": 8.236,
+     "tp1": 8.097,
+     "tp2": 8.062,
+     "margin": 87.448063,
+     "risk": 8.1695,
+     "exp": 0.125,
+     "placed": 1796420455.6,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    },
+    {
+     "client_id": "<id>",
+     "tier": "edge",
+     "px": 8.181,
+     "sl": 8.236,
+     "tp1": 8.097,
+     "tp2": 8.055,
+     "margin": 53.622676,
+     "risk": 4.0848,
+     "exp": 0.145,
+     "placed": 1796420455.6,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 8.196,
+   "low": 7.997,
+   "height": 0.199,
+   "height_pct": 0.02458,
+   "atr": 0.05779285,
+   "height_atr": 3.44,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 2,
+   "touches_low": 2,
+   "crossings": 5,
+   "last_ts": 1796420700000,
+   "side_pick": {
+    "score": -2,
+    "direction": "bearish",
+    "bias": "近端方向 bearish、阳线量 / 阴线量 0.56",
+    "vol_ratio": 0.555,
+    "pick": "short"
+   }
+  },
+  "refreshed": 1796421064.4
+ },
+ "BNB-USDT-SWAP": {
+  "symbol": "BNB",
+  "inst": "BNB-USDT-SWAP",
+  "orders": {
+   "short": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 479.71,
+     "sl": 483.47,
+     "tp1": 475.95,
+     "tp2": 474.07,
+     "margin": 43.4036,
+     "risk": 3.7726,
+     "exp": 0.116,
+     "placed": 1796420455.6,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    },
+    {
+     "client_id": "<id>",
+     "tier": "edge",
+     "px": 480.47,
+     "sl": 483.47,
+     "tp1": 475.95,
+     "tp2": 473.69,
+     "margin": 40.8982,
+     "risk": 2.9176,
+     "exp": 0.138,
+     "placed": 1796420808.7,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 481.32,
+   "low": 470.58,
+   "height": 10.74,
+   "height_pct": 0.02257,
+   "atr": 3.2699778,
+   "height_atr": 3.28,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 2,
+   "touches_low": 2,
+   "crossings": 5,
+   "last_ts": 1796420700000,
+   "side_pick": {
+    "score": -2,
+    "direction": "bearish",
+    "bias": "近端方向 bearish、阳线量 / 阴线量 0.48",
+    "vol_ratio": 0.48,
+    "pick": "short"
+   }
+  },
+  "refreshed": 1796421064.4
+ }
+}
