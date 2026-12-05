@@ -1,0 +1,41 @@
+{
+ "MSTR-USDT-SWAP": {
+  "symbol": "MSTR",
+  "inst": "MSTR-USDT-SWAP",
+  "orders": {},
+  "filled": {
+   "long": {
+    "at": 1796462463.8,
+    "entry": 60.42,
+    "sl": 59.97,
+    "ord_id": "<id>",
+    "placed": 1796459498.5,
+    "cTime": 1796462453030.0,
+    "structure_id": "<id>"
+   }
+  },
+  "range": {
+   "high": 61.53,
+   "low": 60.23,
+   "height": 1.3,
+   "height_pct": 0.02135,
+   "atr": 0.28706099,
+   "height_atr": 4.53,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 4,
+   "touches_low": 5,
+   "crossings": 8,
+   "last_ts": 1796464200000,
+   "side_pick": {
+    "score": -1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 0.52",
+    "vol_ratio": 0.518,
+    "pick": "short"
+   }
+  },
+  "refreshed": 1796465166.6
+ }
+}
