@@ -1,0 +1,62 @@
+{
+ "SOXL-USDT-SWAP": {
+  "symbol": "SOXL",
+  "inst": "SOXL-USDT-SWAP",
+  "orders": {
+   "long": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 38.02,
+     "sl": 37.87,
+     "tp1": 38.17,
+     "tp2": 38.23,
+     "margin": 150.406548,
+     "risk": 8.0153,
+     "exp": 0.033,
+     "placed": 1796452543.4,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    },
+    {
+     "client_id": "<id>",
+     "tier": "edge",
+     "px": 37.99,
+     "sl": 37.87,
+     "tp1": 38.16,
+     "tp2": 38.25,
+     "margin": 65.5233,
+     "risk": 2.925,
+     "exp": 0.029,
+     "placed": 1796452543.4,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 38.37,
+   "low": 37.96,
+   "height": 0.41,
+   "height_pct": 0.01074,
+   "atr": 0.19619332,
+   "height_atr": 2.09,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 2,
+   "touches_low": 2,
+   "crossings": 6,
+   "last_ts": 1796452200000,
+   "side_pick": {
+    "score": 1,
+    "direction": "bullish",
+    "bias": "近端方向 bullish、阳线量 / 阴线量 1.11",
+    "vol_ratio": 1.108,
+    "pick": "long"
+   }
+  },
+  "refreshed": 1796452543.4
+ }
+}
