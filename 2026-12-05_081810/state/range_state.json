@@ -1,0 +1,62 @@
+{
+ "SOXL-USDT-SWAP": {
+  "symbol": "SOXL",
+  "inst": "SOXL-USDT-SWAP",
+  "orders": {
+   "short": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 38.31,
+     "sl": 38.46,
+     "tp1": 38.16,
+     "tp2": 38.1,
+     "margin": 170.281896,
+     "risk": 8.1982,
+     "exp": 0.031,
+     "placed": 1796457358.0,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    },
+    {
+     "client_id": "<id>",
+     "tier": "edge",
+     "px": 38.34,
+     "sl": 38.46,
+     "tp1": 38.17,
+     "tp2": 38.08,
+     "margin": 55.3381,
+     "risk": 2.2295,
+     "exp": 0.027,
+     "placed": 1796457358.0,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 38.37,
+   "low": 37.96,
+   "height": 0.41,
+   "height_pct": 0.01074,
+   "atr": 0.13280878,
+   "height_atr": 3.09,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 3,
+   "touches_low": 4,
+   "crossings": 11,
+   "last_ts": 1796458200000,
+   "side_pick": {
+    "score": 0,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 1.03",
+    "vol_ratio": 1.027,
+    "pick": "short"
+   }
+  },
+  "refreshed": 1796458600.2
+ }
+}
