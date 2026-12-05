@@ -1,0 +1,42 @@
+{
+ "AVAX-USDT-SWAP": {
+  "symbol": "AVAX",
+  "inst": "AVAX-USDT-SWAP",
+  "market": "crypto",
+  "system": "crypto",
+  "tier": "提前",
+  "setup": "L3",
+  "stance": "均衡",
+  "side": "short",
+  "entry": 6.5,
+  "stop": 6.539,
+  "tp1": 6.424,
+  "tp2": 6.348,
+  "tp3": 6.272,
+  "stages": [],
+  "runner": false,
+  "runner_atr": null,
+  "pullback": false,
+  "breakout_px": 6.5,
+  "win": 41,
+  "confidence": 60,
+  "cost_win_pct": 0.0008,
+  "cost_loss_pct": 0.0012,
+  "created": 1796217393.2,
+  "expires": 1796219193.2,
+  "mode": "trigger",
+  "trigger_client_id": "<id>",
+  "margin": 67.95216,
+  "risk": 4.3992,
+  "htf": {
+   "factor": 0.5,
+   "why": "现价在 52 周区间的 9%（贴着一年低点做空）",
+   "pos52": 0.088,
+   "weekly": "below",
+   "src": "okx"
+  },
+  "sz": 94.0,
+  "algo_id": "<id>",
+  "cancel_reason": "PA_CRYPTO_ENABLED 已暂停币种入场"
+ }
+}
