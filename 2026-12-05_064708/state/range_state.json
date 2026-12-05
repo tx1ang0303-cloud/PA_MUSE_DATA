@@ -1,0 +1,41 @@
+{
+ "SOXL-USDT-SWAP": {
+  "symbol": "SOXL",
+  "inst": "SOXL-USDT-SWAP",
+  "orders": {},
+  "filled": {
+   "long": {
+    "at": 1796452813.8,
+    "entry": 38.02,
+    "sl": 37.87,
+    "ord_id": "<id>",
+    "placed": 1796452543.4,
+    "cTime": 1796452640018.0,
+    "structure_id": "<id>"
+   }
+  },
+  "range": {
+   "high": 38.37,
+   "low": 37.96,
+   "height": 0.41,
+   "height_pct": 0.01074,
+   "atr": 0.18416672,
+   "height_atr": 2.23,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 2,
+   "touches_low": 3,
+   "crossings": 6,
+   "last_ts": 1796452800000,
+   "side_pick": {
+    "score": 0,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 0.85",
+    "vol_ratio": 0.85,
+    "pick": "long"
+   }
+  },
+  "refreshed": 1796453201.3
+ }
+}
