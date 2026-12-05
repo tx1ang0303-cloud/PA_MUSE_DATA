@@ -1,0 +1,479 @@
+{
+ "owned": {
+  "MSTR-USDT-SWAP|long": {
+   "cTime": 1796462453030.0,
+   "source": "range",
+   "at": "2026-12-05 09:21:20"
+  },
+  "TQQQ-USDT-SWAP|long": {
+   "cTime": 1796007744167.0,
+   "source": "market",
+   "at": "2026-11-30 03:02:31",
+   "sz": 2.9
+  },
+  "SOL-USDT-SWAP|long": {
+   "cTime": 1796181950461.0,
+   "source": "range",
+   "at": "2026-12-02 03:27:28"
+  },
+  "TRUMP-USDT-SWAP|short": {
+   "cTime": 1796091238296.0,
+   "source": "range",
+   "at": "2026-12-01 02:15:05"
+  },
+  "UNI-USDT-SWAP|long": {
+   "cTime": 1796022715369.0,
+   "source": "trigger",
+   "at": "2026-11-30 07:13:57",
+   "sz": 176.0
+  },
+  "NEAR-USDT-SWAP|long": {
+   "cTime": 1796167900154.0,
+   "source": "trigger",
+   "at": "2026-12-01 23:31:49",
+   "sz": 12.8
+  },
+  "ZEC-USDT-SWAP|long": {
+   "cTime": 1796166077702.0,
+   "source": "trigger",
+   "at": "2026-12-01 23:01:25",
+   "sz": 39.0
+  },
+  "LTC-USDT-SWAP|long": {
+   "cTime": 1796108402602.0,
+   "source": "range",
+   "at": "2026-12-01 07:00:04"
+  },
+  "WLD-USDT-SWAP|long": {
+   "cTime": 1796040037255.0,
+   "source": "range",
+   "at": "2026-11-30 12:01:03"
+  },
+  "HYPE-USDT-SWAP|long": {
+   "cTime": 1796041965138.0,
+   "source": "trigger",
+   "at": "2026-11-30 12:36:37",
+   "sz": 48.0
+  },
+  "BCH-USDT-SWAP|long": {
+   "cTime": 1796065385654.0,
+   "source": "range",
+   "at": "2026-11-30 19:04:44"
+  },
+  "LINK-USDT-SWAP|long": {
+   "cTime": 1796067682748.0,
+   "source": "range",
+   "at": "2026-11-30 19:43:23"
+  },
+  "TRUMP-USDT-SWAP|long": {
+   "cTime": 1796118402867.0,
+   "source": "market",
+   "at": "2026-12-01 09:46:49",
+   "sz": 1478.0
+  },
+  "ENA-USDT-SWAP|short": {
+   "cTime": 1796056434662.0,
+   "source": "trigger",
+   "at": "2026-11-30 16:39:15",
+   "sz": 400.0
+  },
+  "LINK-USDT-SWAP|short": {
+   "cTime": 1796058872085.0,
+   "source": "range",
+   "at": "2026-11-30 17:21:50"
+  },
+  "MSTR-USDT-SWAP|short": {
+   "cTime": 1796068501147.0,
+   "source": "trigger",
+   "at": "2026-11-30 19:59:12",
+   "sz": 7.92
+  },
+  "NEAR-USDT-SWAP|short": {
+   "cTime": 1796076012783.0,
+   "source": "range",
+   "at": "2026-11-30 22:01:54"
+  },
+  "WLD-USDT-SWAP|short": {
+   "cTime": 1796079400459.0,
+   "source": "range",
+   "at": "2026-11-30 23:00:13"
+  },
+  "DOGE-USDT-SWAP|short": {
+   "cTime": 1796223134836.0,
+   "source": "range",
+   "at": "2026-12-02 14:55:08"
+  },
+  "IREN-USDT-SWAP|long": {
+   "cTime": 1796086946550.0,
+   "source": "trigger",
+   "at": "2026-12-01 01:05:53",
+   "sz": 11.8
+  },
+  "TSLA-USDT-SWAP|long": {
+   "cTime": 1796089688861.0,
+   "source": "market",
+   "at": "2026-12-01 01:48:16",
+   "sz": 1.99
+  },
+  "PLTR-USDT-SWAP|short": {
+   "cTime": 1796096872586.0,
+   "source": "market",
+   "at": "2026-12-01 03:48:00",
+   "sz": 6.23
+  },
+  "QCOM-USDT-SWAP|short": {
+   "cTime": 1796097783828.0,
+   "source": "market",
+   "at": "2026-12-01 04:03:11",
+   "sz": 2.95
+  },
+  "ENA-USDT-SWAP|long": {
+   "cTime": 1796166093375.0,
+   "source": "market",
+   "at": "2026-12-01 23:01:41",
+   "sz": 139.0
+  },
+  "ORCL-USDT-SWAP|long": {
+   "cTime": 1796111316893.0,
+   "source": "market",
+   "at": "2026-12-01 07:48:43",
+   "sz": 2.32
+  },
+  "SOXL-USDT-SWAP|long": {
+   "cTime": 1796462448381.0,
+   "source": "range",
+   "at": "2026-12-05 09:21:06"
+  },
+  "ZEC-USDT-SWAP|short": {
+   "cTime": 1796127213350.0,
+   "source": "range",
+   "at": "2026-12-01 12:15:00"
+  },
+  "UNI-USDT-SWAP|short": {
+   "cTime": 1796136988965.0,
+   "source": "range",
+   "at": "2026-12-01 14:57:51"
+  },
+  "ARB-USDT-SWAP|long": {
+   "cTime": 1796167682028.0,
+   "source": "trigger",
+   "at": "2026-12-01 23:31:17",
+   "sz": 199.1
+  },
+  "DOGE-USDT-SWAP|long": {
+   "cTime": 1796461249639.0,
+   "source": "range",
+   "at": "2026-12-05 09:02:14"
+  },
+  "XRP-USDT-SWAP|long": {
+   "cTime": 1796235928710.0,
+   "source": "range",
+   "at": "2026-12-02 18:26:55"
+  },
+  "XRP-USDT-SWAP|short": {
+   "cTime": 1796305692682.0,
+   "source": "range",
+   "at": "2026-12-03 13:50:13"
+  },
+  "ETH-USDT-SWAP|short": {
+   "cTime": 1796379354751.0,
+   "source": "range",
+   "at": "2026-12-04 10:16:41"
+  },
+  "SOL-USDT-SWAP|short": {
+   "cTime": 1796404438158.0,
+   "source": "range",
+   "at": "2026-12-04 17:15:30"
+  },
+  "NVDA-USDT-SWAP|short": {
+   "cTime": 1796436235354.0,
+   "source": "range",
+   "at": "2026-12-05 02:05:07"
+  },
+  "SOXL-USDT-SWAP|short": {
+   "cTime": 1796458634569.0,
+   "source": "range",
+   "at": "2026-12-05 08:20:06"
+  },
+  "ETH-USDT-SWAP|long": {
+   "cTime": 1796471342558.0,
+   "source": "range",
+   "at": "2026-12-05 11:50:05"
+  }
+ },
+ "plans": {
+  "LINK-USDT-SWAP|short|8.167": {
+   "instId": "LINK-USDT-SWAP",
+   "posSide": "short",
+   "entry": 8.167,
+   "sl": 8.236,
+   "tp1": 8.097,
+   "tp2": 8.062,
+   "tp3": 8.026,
+   "stages": [],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-12-04 22:06:06"
+  },
+  "LINK-USDT-SWAP|short|8.181": {
+   "instId": "LINK-USDT-SWAP",
+   "posSide": "short",
+   "entry": 8.181,
+   "sl": 8.236,
+   "tp1": 8.097,
+   "tp2": 8.055,
+   "tp3": 8.012,
+   "stages": [],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-12-04 22:06:12"
+  },
+  "BNB-USDT-SWAP|short|479.71": {
+   "instId": "BNB-USDT-SWAP",
+   "posSide": "short",
+   "entry": 479.71,
+   "sl": 483.47,
+   "tp1": 475.95,
+   "tp2": 474.07,
+   "tp3": 472.19,
+   "stages": [],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-12-04 22:06:21"
+  },
+  "BNB-USDT-SWAP|short|480.47": {
+   "instId": "BNB-USDT-SWAP",
+   "posSide": "short",
+   "entry": 480.47,
+   "sl": 483.47,
+   "tp1": 475.95,
+   "tp2": 473.69,
+   "tp3": 471.43,
+   "stages": [],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-12-04 21:47:00"
+  },
+  "DOGE-USDT-SWAP|long|0.04445": {
+   "instId": "DOGE-USDT-SWAP",
+   "posSide": "long",
+   "entry": 0.04445,
+   "sl": 0.04379,
+   "tp1": 0.04511,
+   "tp2": 0.04544,
+   "tp3": 0.04577,
+   "stages": [
+    0.04394
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-12-05 03:11:07"
+  },
+  "DOGE-USDT-SWAP|long|0.04432": {
+   "instId": "DOGE-USDT-SWAP",
+   "posSide": "long",
+   "entry": 0.04432,
+   "sl": 0.04379,
+   "tp1": 0.04511,
+   "tp2": 0.0455,
+   "tp3": 0.0459,
+   "stages": [],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-12-05 03:36:11"
+  },
+  "XRP-USDT-SWAP|long|0.7154": {
+   "instId": "XRP-USDT-SWAP",
+   "posSide": "long",
+   "entry": 0.7154,
+   "sl": 0.7076,
+   "tp1": 0.7232,
+   "tp2": 0.7271,
+   "tp3": 0.731,
+   "stages": [
+    0.7097
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-12-05 04:17:04"
+  },
+  "DOGE-USDT-SWAP|long|0.04608": {
+   "instId": "DOGE-USDT-SWAP",
+   "posSide": "long",
+   "entry": 0.04608,
+   "sl": 0.04584,
+   "tp1": 0.04633,
+   "tp2": 0.04645,
+   "tp3": 0.04658,
+   "stages": [],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-12-05 08:41:31"
+  },
+  "DOGE-USDT-SWAP|long|0.04603": {
+   "instId": "DOGE-USDT-SWAP",
+   "posSide": "long",
+   "entry": 0.04603,
+   "sl": 0.04584,
+   "tp1": 0.04633,
+   "tp2": 0.04648,
+   "tp3": 0.04663,
+   "stages": [],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-12-05 08:41:37"
+  },
+  "ETH-USDT-SWAP|long|1372.09": {
+   "instId": "ETH-USDT-SWAP",
+   "posSide": "long",
+   "entry": 1372.09,
+   "sl": 1353.21,
+   "tp1": 1390.97,
+   "tp2": 1400.41,
+   "tp3": 1409.85,
+   "stages": [
+    1358.6
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-12-05 11:21:10"
+  },
+  "ETH-USDT-SWAP|long|1368.31": {
+   "instId": "ETH-USDT-SWAP",
+   "posSide": "long",
+   "entry": 1368.31,
+   "sl": 1353.21,
+   "tp1": 1390.97,
+   "tp2": 1402.3,
+   "tp3": 1413.63,
+   "stages": [],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-12-05 11:21:16"
+  },
+  "ETH-USDT-SWAP|short|1409.85": {
+   "instId": "ETH-USDT-SWAP",
+   "posSide": "short",
+   "entry": 1409.85,
+   "sl": 1428.73,
+   "tp1": 1390.97,
+   "tp2": 1381.53,
+   "tp3": 1372.09,
+   "stages": [
+    1423.34
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-12-05 11:47:08"
+  },
+  "COIN-USDT-SWAP|short|88.71": {
+   "instId": "COIN-USDT-SWAP",
+   "posSide": "short",
+   "entry": 88.71,
+   "sl": 89.95,
+   "tp1": 87.47,
+   "tp2": 86.85,
+   "tp3": 86.22,
+   "stages": [
+    89.6,
+    89.78
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-12-05 12:20:52"
+  },
+  "COIN-USDT-SWAP|short|88.96": {
+   "instId": "COIN-USDT-SWAP",
+   "posSide": "short",
+   "entry": 88.96,
+   "sl": 89.95,
+   "tp1": 87.47,
+   "tp2": 86.72,
+   "tp3": 85.97,
+   "stages": [
+    89.6,
+    89.78
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-12-05 12:20:58"
+  },
+  "NVDA-USDT-SWAP|short|134.03": {
+   "instId": "NVDA-USDT-SWAP",
+   "posSide": "short",
+   "entry": 134.03,
+   "sl": 134.58,
+   "tp1": 133.47,
+   "tp2": 133.19,
+   "tp3": 132.9,
+   "stages": [],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-12-05 12:35:57"
+  },
+  "BTC-USDT-SWAP|short|44480.0": {
+   "instId": "BTC-USDT-SWAP",
+   "posSide": "short",
+   "entry": 44480.0,
+   "sl": 45547.3,
+   "tp1": 43412.7,
+   "tp2": 42879.1,
+   "tp3": 42345.4,
+   "stages": [
+    45242.4,
+    45394.9
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-12-05 12:26:34"
+  },
+  "BTC-USDT-SWAP|short|44693.5": {
+   "instId": "BTC-USDT-SWAP",
+   "posSide": "short",
+   "entry": 44693.5,
+   "sl": 45547.3,
+   "tp1": 43412.7,
+   "tp2": 42772.3,
+   "tp3": 42131.9,
+   "stages": [
+    45242.4,
+    45394.9
+   ],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-12-05 12:26:40"
+  },
+  "NVDA-USDT-SWAP|short|134.14": {
+   "instId": "NVDA-USDT-SWAP",
+   "posSide": "short",
+   "entry": 134.14,
+   "sl": 134.58,
+   "tp1": 133.47,
+   "tp2": 133.13,
+   "tp3": 132.79,
+   "stages": [],
+   "runner": false,
+   "runner_atr": null,
+   "placed_at": "2026-12-05 12:36:03"
+  }
+ },
+ "positions": {
+  "DOGE-USDT-SWAP|long": {
+   "instId": "DOGE-USDT-SWAP",
+   "posSide": "long",
+   "sz": 36.57,
+   "entry": 0.0460700464861909,
+   "ctime": 1796461249639.0,
+   "sl": 0.04584,
+   "tp1": 0.04633,
+   "tp2": 0.04648,
+   "tp3": 0.04663,
+   "stages": [],
+   "stages_placed": true,
+   "tp_done": 0,
+   "breakeven": false,
+   "locked": false,
+   "updated_at": "2026-12-05 09:05:56"
+  }
+ }
+}
