@@ -1,0 +1,62 @@
+{
+ "ETH-USDT-SWAP": {
+  "symbol": "ETH",
+  "inst": "ETH-USDT-SWAP",
+  "orders": {
+   "long": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 1372.09,
+     "sl": 1353.21,
+     "tp1": 1390.97,
+     "tp2": 1400.41,
+     "margin": 68.074552,
+     "risk": 7.9655,
+     "exp": 0.152,
+     "placed": 1796469661.5,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    },
+    {
+     "client_id": "<id>",
+     "tier": "edge",
+     "px": 1368.31,
+     "sl": 1353.21,
+     "tp1": 1390.97,
+     "tp2": 1402.3,
+     "margin": 55.742621,
+     "risk": 3.9849,
+     "exp": 0.187,
+     "placed": 1796469661.5,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 1417.94,
+   "low": 1364.0,
+   "height": 53.94,
+   "height_pct": 0.03878,
+   "atr": 11.44445795,
+   "height_atr": 4.71,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 3,
+   "touches_low": 2,
+   "crossings": 4,
+   "last_ts": 1796470500000,
+   "side_pick": {
+    "score": 0,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 1.10",
+    "vol_ratio": 1.096,
+    "pick": "long"
+   }
+  },
+  "refreshed": 1796470864.3
+ }
+}
