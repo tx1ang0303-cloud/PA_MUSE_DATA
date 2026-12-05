@@ -1,0 +1,58 @@
+{
+ "ETH-USDT-SWAP": {
+  "symbol": "ETH",
+  "inst": "ETH-USDT-SWAP",
+  "orders": {
+   "short": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 1409.85,
+     "sl": 1428.73,
+     "tp1": 1390.97,
+     "tp2": 1381.53,
+     "margin": 69.829991,
+     "risk": 7.979,
+     "exp": 0.151,
+     "placed": 1796471218.8,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {
+   "long": {
+    "at": 1796471401.9,
+    "entry": 1372.09,
+    "sl": 1353.21,
+    "ord_id": "<id>",
+    "placed": 1796469661.5,
+    "cTime": 1796471342558.0,
+    "structure_id": "<id>"
+   }
+  },
+  "range": {
+   "high": 1417.94,
+   "low": 1364.0,
+   "height": 53.94,
+   "height_pct": 0.03878,
+   "atr": 12.31380791,
+   "height_atr": 4.38,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 3,
+   "touches_low": 3,
+   "crossings": 5,
+   "last_ts": 1796472300000,
+   "side_pick": {
+    "score": -2,
+    "direction": "bearish",
+    "bias": "近端方向 bearish、阳线量 / 阴线量 0.68",
+    "vol_ratio": 0.683,
+    "pick": "short"
+   }
+  },
+  "refreshed": 1796472656.1
+ }
+}
