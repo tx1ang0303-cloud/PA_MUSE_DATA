@@ -1,0 +1,87 @@
+{
+ "SOXL-USDT-SWAP": {
+  "symbol": "SOXL",
+  "inst": "SOXL-USDT-SWAP",
+  "orders": {
+   "short": [
+    {
+     "client_id": "<id>",
+     "tier": "edge",
+     "px": 38.34,
+     "sl": 38.46,
+     "tp1": 38.17,
+     "tp2": 38.08,
+     "margin": 55.3381,
+     "risk": 2.2295,
+     "exp": 0.027,
+     "placed": 1796457358.0,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ],
+   "long": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 38.02,
+     "sl": 37.87,
+     "tp1": 38.17,
+     "tp2": 38.23,
+     "margin": 58.7647,
+     "risk": 3.1317,
+     "exp": 0.033,
+     "placed": 1796459159.0,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    },
+    {
+     "client_id": "<id>",
+     "tier": "edge",
+     "px": 37.99,
+     "sl": 37.87,
+     "tp1": 38.16,
+     "tp2": 38.25,
+     "margin": 200.0,
+     "risk": 4.0999,
+     "exp": 0.029,
+     "placed": 1796459159.0,
+     "structure_id": "<id>"
+    }
+   ]
+  },
+  "filled": {
+   "short": {
+    "at": 1796458804.6,
+    "entry": 38.31,
+    "sl": 38.46,
+    "ord_id": "<id>",
+    "placed": 1796457358.0,
+    "cTime": 1796458634569.0,
+    "structure_id": "<id>"
+   }
+  },
+  "range": {
+   "high": 38.37,
+   "low": 37.96,
+   "height": 0.41,
+   "height_pct": 0.01074,
+   "atr": 0.13189386,
+   "height_atr": 3.11,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 3,
+   "touches_low": 4,
+   "crossings": 11,
+   "last_ts": 1796458500000,
+   "side_pick": {
+    "score": 1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 1.24",
+    "vol_ratio": 1.241,
+    "pick": "both"
+   }
+  },
+  "refreshed": 1796458866.0
+ }
+}
