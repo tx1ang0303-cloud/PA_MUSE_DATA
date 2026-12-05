@@ -1,0 +1,108 @@
+{
+ "MSTR-USDT-SWAP": {
+  "symbol": "MSTR",
+  "inst": "MSTR-USDT-SWAP",
+  "orders": {
+   "long": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 60.42,
+     "sl": 59.97,
+     "tp1": 60.88,
+     "tp2": 61.11,
+     "margin": 75.7006,
+     "risk": 6.9503,
+     "exp": 0.115,
+     "placed": 1796459498.5,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 61.53,
+   "low": 60.23,
+   "height": 1.3,
+   "height_pct": 0.02135,
+   "atr": 0.31469087,
+   "height_atr": 4.13,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 4,
+   "touches_low": 4,
+   "crossings": 7,
+   "last_ts": 1796460600000,
+   "side_pick": {
+    "score": 1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 1.55",
+    "vol_ratio": 1.552,
+    "pick": "long"
+   }
+  },
+  "refreshed": 1796460963.7
+ },
+ "DOGE-USDT-SWAP": {
+  "symbol": "DOGE",
+  "inst": "DOGE-USDT-SWAP",
+  "orders": {
+   "long": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 0.04608,
+     "sl": 0.04584,
+     "tp1": 0.04633,
+     "tp2": 0.04645,
+     "margin": 122.702716,
+     "risk": 8.2443,
+     "exp": 0.081,
+     "placed": 1796460082.5,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    },
+    {
+     "client_id": "<id>",
+     "tier": "edge",
+     "px": 0.04603,
+     "sl": 0.04584,
+     "tp1": 0.04633,
+     "tp2": 0.04648,
+     "margin": 30.5047,
+     "risk": 1.6848,
+     "exp": 0.078,
+     "placed": 1796460082.5,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 0.04668,
+   "low": 0.04598,
+   "height": 0.0007,
+   "height_pct": 0.01511,
+   "atr": 0.00022288,
+   "height_atr": 3.14,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 3,
+   "touches_low": 4,
+   "crossings": 12,
+   "last_ts": 1796460600000,
+   "side_pick": {
+    "score": -1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 0.75",
+    "vol_ratio": 0.755,
+    "pick": "both"
+   }
+  },
+  "refreshed": 1796460988.4
+ }
+}
