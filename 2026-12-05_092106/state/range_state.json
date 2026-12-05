@@ -1,0 +1,117 @@
+{
+ "MSTR-USDT-SWAP": {
+  "symbol": "MSTR",
+  "inst": "MSTR-USDT-SWAP",
+  "orders": {
+   "long": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 60.42,
+     "sl": 59.97,
+     "tp1": 60.88,
+     "tp2": 61.11,
+     "margin": 75.7006,
+     "risk": 6.9503,
+     "exp": 0.115,
+     "placed": 1796459498.5,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    },
+    {
+     "client_id": "<id>",
+     "tier": "edge",
+     "px": 60.33,
+     "sl": 59.97,
+     "tp1": 60.88,
+     "tp2": 61.15,
+     "margin": 54.571821,
+     "risk": 4.1223,
+     "exp": 0.132,
+     "placed": 1796461571.3,
+     "structure_id": "<id>",
+     "ord_id": "<id>"
+    }
+   ]
+  },
+  "filled": {},
+  "range": {
+   "high": 61.53,
+   "low": 60.23,
+   "height": 1.3,
+   "height_pct": 0.02135,
+   "atr": 0.28697693,
+   "height_atr": 4.53,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 4,
+   "touches_low": 4,
+   "crossings": 7,
+   "last_ts": 1796461800000,
+   "side_pick": {
+    "score": 0,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 0.88",
+    "vol_ratio": 0.876,
+    "pick": "long"
+   }
+  },
+  "refreshed": 1796462203.5
+ },
+ "SOXL-USDT-SWAP": {
+  "symbol": "SOXL",
+  "inst": "SOXL-USDT-SWAP",
+  "orders": {
+   "short": [
+    {
+     "client_id": "<id>",
+     "tier": "inner",
+     "px": 38.31,
+     "sl": 38.46,
+     "tp1": 38.16,
+     "tp2": 38.1,
+     "margin": 200.0,
+     "risk": 8.0528,
+     "exp": 0.031,
+     "placed": 1796462463.8,
+     "structure_id": "<id>"
+    }
+   ]
+  },
+  "filled": {
+   "long": {
+    "at": 1796462463.8,
+    "entry": 38.02,
+    "sl": 37.87,
+    "ord_id": "<id>",
+    "placed": 1796461571.3,
+    "cTime": 1796462448381.0,
+    "structure_id": "<id>"
+   }
+  },
+  "range": {
+   "high": 38.37,
+   "low": 37.96,
+   "height": 0.41,
+   "height_pct": 0.01074,
+   "atr": 0.11656706,
+   "height_atr": 3.52,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 4,
+   "touches_low": 4,
+   "crossings": 12,
+   "last_ts": 1796461800000,
+   "side_pick": {
+    "score": -1,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 0.50",
+    "vol_ratio": 0.498,
+    "pick": "both"
+   }
+  },
+  "refreshed": 1796462203.5
+ }
+}
