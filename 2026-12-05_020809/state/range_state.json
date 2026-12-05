@@ -1,0 +1,41 @@
+{
+ "NVDA-USDT-SWAP": {
+  "symbol": "NVDA",
+  "inst": "NVDA-USDT-SWAP",
+  "orders": {},
+  "filled": {
+   "short": {
+    "at": 1796436305.0,
+    "entry": 133.68,
+    "sl": 134.13,
+    "ord_id": "<id>",
+    "placed": 1796436101.6,
+    "cTime": 1796436235354.0,
+    "structure_id": "<id>"
+   }
+  },
+  "range": {
+   "high": 133.87,
+   "low": 132.58,
+   "height": 1.29,
+   "height_pct": 0.00968,
+   "atr": 0.57430963,
+   "height_atr": 2.25,
+   "mode": "structure",
+   "structure_id": "<id>",
+   "status": "confirmed",
+   "touches_high": 2,
+   "touches_low": 2,
+   "crossings": 2,
+   "last_ts": 1796435700000,
+   "side_pick": {
+    "score": 0,
+    "direction": "neutral",
+    "bias": "近端方向 neutral、阳线量 / 阴线量 0.93",
+    "vol_ratio": 0.931,
+    "pick": "short"
+   }
+  },
+  "refreshed": 1796436361.9
+ }
+}
