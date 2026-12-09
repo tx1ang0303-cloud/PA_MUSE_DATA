@@ -1,0 +1,355 @@
+{
+ "schema": 1,
+ "mode": "research_only",
+ "scheduler": {
+  "state": "error",
+  "started_ms": 1796726996216,
+  "finished_ms": 1796727008299,
+  "returncode": 1,
+  "batch": {
+   "public_requests": 16,
+   "symbols": {
+    "failed": 16
+   },
+   "errors": {
+    "5m/network_SSLError": 16
+   }
+  }
+ },
+ "collection_window": {
+  "since_ms_exclusive": 1796707037213,
+  "until_ms_inclusive": 1796793437213
+ },
+ "mature_window": {
+  "since_ms_exclusive": 1796706137213,
+  "until_ms_inclusive": 1796792537213
+ },
+ "notes": [
+  "Collection counts use every UTC 5m boundary including closures and pauses. An unrecorded slot gives no evidence about its cause.",
+  "Mature statistics use a window shifted back 15 minutes to allow collection of both follow-ups.",
+  "A mark measures 300s from a traded crossing after publication. Models overlap. 7 and 10 bp are assumed round-trip fees. Queue position, slippage and funding are unmodeled. No orders, fills or realized returns are measured.",
+  "protection_sim is hypothetical. The stop is one tick beyond the anchor and the target is one tick inside its opposite edge. Use the adverse extreme of the stop second, including on ties. Require a trade through the target after the entry second. Unresolved exits use the 300s mark."
+ ],
+ "instruments": {
+  "SOXL-USDT-SWAP": {
+   "asset_type": "stock",
+   "status": "no_database",
+   "db_bytes": null,
+   "collection": {
+    "observed_anchors": 0,
+    "seconds_complete": 0,
+    "trend_known": 0,
+    "first_observed_ms": null,
+    "last_observed_ms": null,
+    "max_latency_ms": null,
+    "unrecorded_grid_slots": 288
+   },
+   "mature": {
+    "first_asof_ms": null,
+    "last_asof_ms": null,
+    "missing_anchors_between_first_and_last": 0,
+    "by_tick_and_session": {}
+   }
+  },
+  "TQQQ-USDT-SWAP": {
+   "asset_type": "stock",
+   "status": "no_database",
+   "db_bytes": null,
+   "collection": {
+    "observed_anchors": 0,
+    "seconds_complete": 0,
+    "trend_known": 0,
+    "first_observed_ms": null,
+    "last_observed_ms": null,
+    "max_latency_ms": null,
+    "unrecorded_grid_slots": 288
+   },
+   "mature": {
+    "first_asof_ms": null,
+    "last_asof_ms": null,
+    "missing_anchors_between_first_and_last": 0,
+    "by_tick_and_session": {}
+   }
+  },
+  "NVDA-USDT-SWAP": {
+   "asset_type": "stock",
+   "status": "no_database",
+   "db_bytes": null,
+   "collection": {
+    "observed_anchors": 0,
+    "seconds_complete": 0,
+    "trend_known": 0,
+    "first_observed_ms": null,
+    "last_observed_ms": null,
+    "max_latency_ms": null,
+    "unrecorded_grid_slots": 288
+   },
+   "mature": {
+    "first_asof_ms": null,
+    "last_asof_ms": null,
+    "missing_anchors_between_first_and_last": 0,
+    "by_tick_and_session": {}
+   }
+  },
+  "TSLA-USDT-SWAP": {
+   "asset_type": "stock",
+   "status": "no_database",
+   "db_bytes": null,
+   "collection": {
+    "observed_anchors": 0,
+    "seconds_complete": 0,
+    "trend_known": 0,
+    "first_observed_ms": null,
+    "last_observed_ms": null,
+    "max_latency_ms": null,
+    "unrecorded_grid_slots": 288
+   },
+   "mature": {
+    "first_asof_ms": null,
+    "last_asof_ms": null,
+    "missing_anchors_between_first_and_last": 0,
+    "by_tick_and_session": {}
+   }
+  },
+  "PLTR-USDT-SWAP": {
+   "asset_type": "stock",
+   "status": "no_database",
+   "db_bytes": null,
+   "collection": {
+    "observed_anchors": 0,
+    "seconds_complete": 0,
+    "trend_known": 0,
+    "first_observed_ms": null,
+    "last_observed_ms": null,
+    "max_latency_ms": null,
+    "unrecorded_grid_slots": 288
+   },
+   "mature": {
+    "first_asof_ms": null,
+    "last_asof_ms": null,
+    "missing_anchors_between_first_and_last": 0,
+    "by_tick_and_session": {}
+   }
+  },
+  "MSTR-USDT-SWAP": {
+   "asset_type": "stock",
+   "status": "no_database",
+   "db_bytes": null,
+   "collection": {
+    "observed_anchors": 0,
+    "seconds_complete": 0,
+    "trend_known": 0,
+    "first_observed_ms": null,
+    "last_observed_ms": null,
+    "max_latency_ms": null,
+    "unrecorded_grid_slots": 288
+   },
+   "mature": {
+    "first_asof_ms": null,
+    "last_asof_ms": null,
+    "missing_anchors_between_first_and_last": 0,
+    "by_tick_and_session": {}
+   }
+  },
+  "COIN-USDT-SWAP": {
+   "asset_type": "stock",
+   "status": "no_database",
+   "db_bytes": null,
+   "collection": {
+    "observed_anchors": 0,
+    "seconds_complete": 0,
+    "trend_known": 0,
+    "first_observed_ms": null,
+    "last_observed_ms": null,
+    "max_latency_ms": null,
+    "unrecorded_grid_slots": 288
+   },
+   "mature": {
+    "first_asof_ms": null,
+    "last_asof_ms": null,
+    "missing_anchors_between_first_and_last": 0,
+    "by_tick_and_session": {}
+   }
+  },
+  "QQQ-USDT-SWAP": {
+   "asset_type": "stock",
+   "status": "no_database",
+   "db_bytes": null,
+   "collection": {
+    "observed_anchors": 0,
+    "seconds_complete": 0,
+    "trend_known": 0,
+    "first_observed_ms": null,
+    "last_observed_ms": null,
+    "max_latency_ms": null,
+    "unrecorded_grid_slots": 288
+   },
+   "mature": {
+    "first_asof_ms": null,
+    "last_asof_ms": null,
+    "missing_anchors_between_first_and_last": 0,
+    "by_tick_and_session": {}
+   }
+  },
+  "ETH-USDT-SWAP": {
+   "asset_type": "crypto",
+   "status": "no_database",
+   "db_bytes": null,
+   "collection": {
+    "observed_anchors": 0,
+    "seconds_complete": 0,
+    "trend_known": 0,
+    "first_observed_ms": null,
+    "last_observed_ms": null,
+    "max_latency_ms": null,
+    "unrecorded_grid_slots": 288
+   },
+   "mature": {
+    "first_asof_ms": null,
+    "last_asof_ms": null,
+    "missing_anchors_between_first_and_last": 0,
+    "by_tick_and_session": {}
+   }
+  },
+  "LINK-USDT-SWAP": {
+   "asset_type": "crypto",
+   "status": "no_database",
+   "db_bytes": null,
+   "collection": {
+    "observed_anchors": 0,
+    "seconds_complete": 0,
+    "trend_known": 0,
+    "first_observed_ms": null,
+    "last_observed_ms": null,
+    "max_latency_ms": null,
+    "unrecorded_grid_slots": 288
+   },
+   "mature": {
+    "first_asof_ms": null,
+    "last_asof_ms": null,
+    "missing_anchors_between_first_and_last": 0,
+    "by_tick_and_session": {}
+   }
+  },
+  "BTC-USDT-SWAP": {
+   "asset_type": "crypto",
+   "status": "no_database",
+   "db_bytes": null,
+   "collection": {
+    "observed_anchors": 0,
+    "seconds_complete": 0,
+    "trend_known": 0,
+    "first_observed_ms": null,
+    "last_observed_ms": null,
+    "max_latency_ms": null,
+    "unrecorded_grid_slots": 288
+   },
+   "mature": {
+    "first_asof_ms": null,
+    "last_asof_ms": null,
+    "missing_anchors_between_first_and_last": 0,
+    "by_tick_and_session": {}
+   }
+  },
+  "SOL-USDT-SWAP": {
+   "asset_type": "crypto",
+   "status": "no_database",
+   "db_bytes": null,
+   "collection": {
+    "observed_anchors": 0,
+    "seconds_complete": 0,
+    "trend_known": 0,
+    "first_observed_ms": null,
+    "last_observed_ms": null,
+    "max_latency_ms": null,
+    "unrecorded_grid_slots": 288
+   },
+   "mature": {
+    "first_asof_ms": null,
+    "last_asof_ms": null,
+    "missing_anchors_between_first_and_last": 0,
+    "by_tick_and_session": {}
+   }
+  },
+  "XRP-USDT-SWAP": {
+   "asset_type": "crypto",
+   "status": "no_database",
+   "db_bytes": null,
+   "collection": {
+    "observed_anchors": 0,
+    "seconds_complete": 0,
+    "trend_known": 0,
+    "first_observed_ms": null,
+    "last_observed_ms": null,
+    "max_latency_ms": null,
+    "unrecorded_grid_slots": 288
+   },
+   "mature": {
+    "first_asof_ms": null,
+    "last_asof_ms": null,
+    "missing_anchors_between_first_and_last": 0,
+    "by_tick_and_session": {}
+   }
+  },
+  "AVAX-USDT-SWAP": {
+   "asset_type": "crypto",
+   "status": "no_database",
+   "db_bytes": null,
+   "collection": {
+    "observed_anchors": 0,
+    "seconds_complete": 0,
+    "trend_known": 0,
+    "first_observed_ms": null,
+    "last_observed_ms": null,
+    "max_latency_ms": null,
+    "unrecorded_grid_slots": 288
+   },
+   "mature": {
+    "first_asof_ms": null,
+    "last_asof_ms": null,
+    "missing_anchors_between_first_and_last": 0,
+    "by_tick_and_session": {}
+   }
+  },
+  "DOGE-USDT-SWAP": {
+   "asset_type": "crypto",
+   "status": "no_database",
+   "db_bytes": null,
+   "collection": {
+    "observed_anchors": 0,
+    "seconds_complete": 0,
+    "trend_known": 0,
+    "first_observed_ms": null,
+    "last_observed_ms": null,
+    "max_latency_ms": null,
+    "unrecorded_grid_slots": 288
+   },
+   "mature": {
+    "first_asof_ms": null,
+    "last_asof_ms": null,
+    "missing_anchors_between_first_and_last": 0,
+    "by_tick_and_session": {}
+   }
+  },
+  "BNB-USDT-SWAP": {
+   "asset_type": "crypto",
+   "status": "no_database",
+   "db_bytes": null,
+   "collection": {
+    "observed_anchors": 0,
+    "seconds_complete": 0,
+    "trend_known": 0,
+    "first_observed_ms": null,
+    "last_observed_ms": null,
+    "max_latency_ms": null,
+    "unrecorded_grid_slots": 288
+   },
+   "mature": {
+    "first_asof_ms": null,
+    "last_asof_ms": null,
+    "missing_anchors_between_first_and_last": 0,
+    "by_tick_and_session": {}
+   }
+  }
+ }
+}
