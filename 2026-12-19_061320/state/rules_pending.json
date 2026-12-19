@@ -1,0 +1,357 @@
+{
+ "AVAX-USDT-SWAP": {
+  "symbol": "AVAX",
+  "inst": "AVAX-USDT-SWAP",
+  "market": "crypto",
+  "system": "crypto",
+  "tier": "提前",
+  "setup": "L3",
+  "stance": "均衡",
+  "side": "short",
+  "entry": 6.5,
+  "stop": 6.539,
+  "tp1": 6.424,
+  "tp2": 6.348,
+  "tp3": 6.272,
+  "stages": [],
+  "runner": false,
+  "runner_atr": null,
+  "pullback": false,
+  "breakout_px": 6.5,
+  "win": 41,
+  "confidence": 60,
+  "cost_win_pct": 0.0008,
+  "cost_loss_pct": 0.0012,
+  "created": 1796217393.2,
+  "expires": 1796219193.2,
+  "mode": "trigger",
+  "trigger_client_id": "<id>",
+  "margin": 67.95216,
+  "risk": 4.3992,
+  "htf": {
+   "factor": 0.5,
+   "why": "现价在 52 周区间的 9%（贴着一年低点做空）",
+   "pos52": 0.088,
+   "weekly": "below",
+   "src": "okx"
+  },
+  "sz": 94.0,
+  "algo_id": "<id>",
+  "cancel_reason": "新一轮结论不是 trade",
+  "cancel_ack": false,
+  "reconcile_reason": "parent_lookup/detail=unavailable,history=unavailable,cli=missing"
+ },
+ "BNB-USDT-SWAP": {
+  "symbol": "BNB",
+  "inst": "BNB-USDT-SWAP",
+  "market": "crypto",
+  "system": "crypto",
+  "tier": "提前",
+  "setup": "L3",
+  "stance": "均衡",
+  "side": "short",
+  "entry": 420.26,
+  "stop": 429.39,
+  "tp1": 392.87,
+  "tp2": null,
+  "tp3": null,
+  "stages": [],
+  "runner": false,
+  "runner_atr": null,
+  "pullback": false,
+  "breakout_px": 420.26,
+  "win": 31,
+  "confidence": 60,
+  "cost_win_pct": 0.0008,
+  "cost_loss_pct": 0.0012,
+  "created": 1796513583.0,
+  "expires": 1796515383.0,
+  "mode": "trigger",
+  "entry_profile": "macro_trend_3r",
+  "trigger_client_id": "<id>",
+  "margin": 30.326313,
+  "risk": 3.4684,
+  "htf": {
+   "factor": 0.5,
+   "why": "现价在 52 周区间的 -18%（贴着一年低点做空）",
+   "pos52": -0.182,
+   "weekly": "below",
+   "src": "okx"
+  },
+  "sz": 36.0,
+  "algo_id": "<id>",
+  "cancel_reason": "新一轮结论不是 trade",
+  "cancel_ack": false,
+  "reconcile_reason": "parent_lookup/detail=unavailable,history=unavailable,cli=missing"
+ },
+ "SOL-USDT-SWAP": {
+  "symbol": "SOL",
+  "inst": "SOL-USDT-SWAP",
+  "market": "crypto",
+  "system": "crypto4h",
+  "tier": "提前",
+  "setup": "L2",
+  "stance": "均衡",
+  "side": "short",
+  "entry": 57.2,
+  "stop": 58.13,
+  "tp1": 55.34,
+  "tp2": 54.41,
+  "tp3": null,
+  "stages": [],
+  "runner": false,
+  "runner_atr": null,
+  "pullback": false,
+  "breakout_px": 57.2,
+  "win": 39,
+  "confidence": 60,
+  "cost_win_pct": 0.0008,
+  "cost_loss_pct": 0.0012,
+  "created": 1797102143.8,
+  "expires": 1797105743.8,
+  "mode": "trigger",
+  "_entry_trace": {
+   "system": "crypto4h",
+   "symbol": "SOL",
+   "bar_period": "1h",
+   "bar_close_at": 1797102000.0,
+   "decided_at": 1797102099.399,
+   "signal_key": "340be7fe336c538d",
+   "plan_key": "6d583669b9d04567",
+   "_seen": {
+    "plan/": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "eligible/": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "registered/trigger": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "attempt/trigger": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "submission_check/trigger": [
+     "accepted",
+     null,
+     null,
+     null
+    ],
+    "withdraw_requested/trigger": [
+     "signal_withdrawn",
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "entry_profile": "macro_trend_3r",
+  "trigger_client_id": "<id>",
+  "margin": 33.422472,
+  "risk": 4.0844,
+  "htf": {
+   "factor": 0.5,
+   "why": "现价在 52 周区间的 6%（贴着一年低点做空）",
+   "pos52": 0.057,
+   "weekly": "below",
+   "src": "okx"
+  },
+  "sz": 4.09,
+  "algo_id": "<id>",
+  "cancel_ack": false,
+  "cancel_reason": "新一轮结论不是 trade",
+  "reconcile_reason": "parent_lookup/detail=unavailable,history=unavailable,cli=missing"
+ },
+ "XLM-USDT-SWAP": {
+  "symbol": "XLM",
+  "inst": "XLM-USDT-SWAP",
+  "market": "crypto",
+  "system": "crypto4h",
+  "tier": "提前",
+  "setup": "H1",
+  "stance": "均衡",
+  "side": "long",
+  "entry": 0.124,
+  "stop": 0.12223,
+  "tp1": 0.12754,
+  "tp2": 0.12931,
+  "tp3": null,
+  "stages": [],
+  "runner": false,
+  "runner_atr": null,
+  "pullback": false,
+  "breakout_px": 0.124,
+  "win": 39,
+  "confidence": 60,
+  "cost_win_pct": 0.0008,
+  "cost_loss_pct": 0.0012,
+  "created": 1797217323.1,
+  "expires": 1797220923.1,
+  "mode": "trigger",
+  "_entry_trace": {
+   "system": "crypto4h",
+   "symbol": "XLM",
+   "bar_period": "1h",
+   "bar_close_at": 1797217200.0,
+   "decided_at": 1797217322.051,
+   "signal_key": "22d22acaa6a36242",
+   "plan_key": "31637d62accf4fe8",
+   "_seen": {
+    "plan/": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "eligible/": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "registered/trigger": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "attempt/trigger": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "submission_check/trigger": [
+     "accepted",
+     null,
+     null,
+     null
+    ],
+    "withdraw_requested/trigger": [
+     "signal_withdrawn",
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "entry_profile": "macro_trend_3r",
+  "trigger_client_id": "<id>",
+  "margin": 25.884386,
+  "risk": 3.9911,
+  "htf": {
+   "factor": 0.5,
+   "why": "周线 520 偏空，和这单方向相反",
+   "pos52": 0.143,
+   "weekly": "below",
+   "src": "okx"
+  },
+  "sz": 20.8,
+  "algo_id": "<id>",
+  "cancel_ack": false,
+  "cancel_reason": "新一轮结论不是 trade",
+  "reconcile_reason": "parent_lookup/detail=unavailable,history=unavailable,cli=missing"
+ },
+ "DOT-USDT-SWAP": {
+  "symbol": "DOT",
+  "inst": "DOT-USDT-SWAP",
+  "market": "crypto",
+  "system": "crypto",
+  "tier": "提前",
+  "setup": "L2",
+  "stance": "均衡",
+  "side": "short",
+  "entry": 0.5384,
+  "stop": 0.5467,
+  "tp1": 0.5218,
+  "tp2": 0.5135,
+  "tp3": null,
+  "stages": [],
+  "runner": false,
+  "runner_atr": null,
+  "pullback": false,
+  "breakout_px": 0.5384,
+  "win": 39,
+  "confidence": 60,
+  "cost_win_pct": 0.0008,
+  "cost_loss_pct": 0.0012,
+  "created": 1797313622.0,
+  "expires": 1797315422.0,
+  "mode": "trigger",
+  "_entry_trace": {
+   "system": "crypto",
+   "symbol": "DOT",
+   "bar_period": "15m",
+   "bar_close_at": 1797313500.0,
+   "decided_at": 1797313597.115,
+   "signal_key": "3d6da0c28318e177",
+   "plan_key": "0a9097dcec4249fe",
+   "_seen": {
+    "plan/": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "eligible/": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "registered/trigger": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "attempt/trigger": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "submission_check/trigger": [
+     "accepted",
+     null,
+     null,
+     null
+    ],
+    "withdraw_requested/trigger": [
+     "signal_withdrawn",
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "entry_profile": "macro_trend_3r",
+  "trigger_client_id": "<id>",
+  "margin": 24.105612,
+  "risk": 3.9989,
+  "htf": {
+   "factor": 0.5,
+   "why": "现价在 52 周区间的 4%（贴着一年低点做空）",
+   "pos52": 0.042,
+   "weekly": "below",
+   "src": "okx"
+  },
+  "sz": 447.0,
+  "algo_id": "<id>",
+  "cancel_ack": false,
+  "cancel_reason": "新一轮结论不是 trade",
+  "reconcile_reason": "parent_lookup/detail=unavailable,history=unavailable,cli=missing"
+ }
+}
