@@ -1,0 +1,1 @@
+{"schema": 1, "window": {"since": 1798581347.4680371, "until": 1798667747.4680371}, "count_type": "evaluations_not_unique_signals_or_fills", "macro_gate_legs": {"4h": true, "1d": true}, "source": "rules_shadow", "research_only_probe": true, "totals": {}, "instruments": [], "source_status": "ok"}
